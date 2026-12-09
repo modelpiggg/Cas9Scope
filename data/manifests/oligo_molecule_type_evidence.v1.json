@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "derived_oligo_molecule_type_evidence",
+  "verified_date": "2026-12-02",
+  "generator": "manual crosswalk from primary article evidence; adapter checks row identity and sequence comparison",
+  "source": {
+    "source_id": "bravo_2022_methods_and_ed_table_1",
+    "title": "Bravo et al. 2022, Structural basis for mismatch surveillance by CRISPR–Cas9",
+    "doi": "10.1038/s41586-022-04470-1",
+    "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+    "methods_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/#sec8",
+    "table_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/pdf/#page=16",
+    "supporting_text": "Methods state that 55-nt DNA duplexes were prepared from synthesized oligonucleotides and separately state that the sgRNA was purchased from Synthego. Extended Data Table 1 labels its twelve TS/NTS rows as IDT and lists sgRNA separately as Synthego.",
+    "verification_date": "2026-12-02"
+  },
+  "classification_rule": "DNA is assigned only to explicitly cross-referenced TS/NTS rows in Extended Data Table 1 under the Methods DNA-duplex preparation context. RNA is assigned only to the separately identified sgRNA row under the Methods sgRNA statement. Sequence correspondence is tracked independently; a mismatch never changes or repairs a manifest sequence.",
+  "records": [
+    {
+      "oligo_id": "Bravo2022_on_target_TS",
+      "source_row": "on_target TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct tta tgc gtc agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_on_target_NTS",
+      "source_row": "on_target NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tga cgc ata aag atg aga cgc tgg agt aca aac gtc agc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_6-8MM_TS",
+      "source_row": "6-8MM TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM/agc tga cgt ttg tac tcc agc gtc agt tct tta tgc gtc agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_6-8MM_NTS",
+      "source_row": "6-8MM NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tga cgc ata aag aac tga cgc tgg agt aca aac gtc agc tct cg",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_9-11MM_TS",
+      "source_row": "9-11MM TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca aga tta tgc gtc agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_9-11MM_NTS",
+      "source_row": "9-11MM NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tga cgc ata atc ttg aga cgc tgg agt aca aac gtc agc tct cg",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_12-14MM_TS",
+      "source_row": "12-14MM TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct aat tgc gtc agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_12-14MM_NTS",
+      "source_row": "12-14MM NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tga cgc aat tag atg aga cgc tgg agt aca aac gtc agc tct cg",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_15-17MM_TS",
+      "source_row": "15-17MM TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct tta acg gtc agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_15-17MM_NTS",
+      "source_row": "15-17MM NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tga ccg tta aag atg aga cgc tgg agt aca aac gtc agc tct cg",
+      "sequence_match_status": "mismatch",
+      "sequence_discrepancy_note": "来源表格行与原始 manifest 转录不一致；此派生项只核验该表行所列分子类型，不修正或替换原始序列。"
+    },
+    {
+      "oligo_id": "Bravo2022_18-20MM_TS",
+      "source_row": "18-20MM TS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "/6-FAM or Cy3/agc tga cgt ttg tac tcc agc gtc tca tct tta tgc cag agc aga gat ttc tgc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_18-20MM_NTS",
+      "source_row": "18-20MM NTS",
+      "molecule_type": "DNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 row",
+      "source_sequence_as_printed": "agc aga aat ctc tgc tct ggc ata aag atg aga cgc tgg agt aca aac gtc agc t",
+      "sequence_match_status": "exact",
+      "sequence_discrepancy_note": null
+    },
+    {
+      "oligo_id": "Bravo2022_sgRNA_construct",
+      "source_row": "sgRNA",
+      "molecule_type": "RNA",
+      "verification_status": "verified",
+      "evidence_source_id": "bravo_2022_methods_and_ed_table_1",
+      "evidence_location": "Methods > Nucleic acid preparation; Extended Data Table 1 sgRNA row",
+      "source_sequence_as_printed": "GACGCAUAAAGAUGAGACGC + 80-mer SpCas9 scaffold",
+      "sequence_match_status": "mismatch",
+      "sequence_discrepancy_note": "论文表格列出20 nt spacer及“+ 80-mer SpCas9 scaffold”；manifest 保留18 nt spacer记录。此处只派生分子类型，不补入剩余 spacer 碱基或 scaffold。"
+    }
+  ]
+}

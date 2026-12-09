@@ -1,0 +1,417 @@
+{
+  "audit_date": "2026-12-01",
+  "passed": 54,
+  "total": 54,
+  "checks": [
+    {
+      "test": "7S4U:A scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        1368,
+        1368
+      ]
+    },
+    {
+      "test": "7S4U:A label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "A",
+        "A",
+        "1"
+      ]
+    },
+    {
+      "test": "7S4U:A coverage in [0,1]",
+      "passed": true,
+      "observed": 0.7982456140350878
+    },
+    {
+      "test": "7S4U:B scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        97,
+        97
+      ]
+    },
+    {
+      "test": "7S4U:B label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "B",
+        "B",
+        "2"
+      ]
+    },
+    {
+      "test": "7S4U:B coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4U:C scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        36,
+        36
+      ]
+    },
+    {
+      "test": "7S4U:C label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "C",
+        "C",
+        "3"
+      ]
+    },
+    {
+      "test": "7S4U:C coverage in [0,1]",
+      "passed": true,
+      "observed": 0.8888888888888888
+    },
+    {
+      "test": "7S4U:D scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        17,
+        17
+      ]
+    },
+    {
+      "test": "7S4U:D label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "D",
+        "D",
+        "4"
+      ]
+    },
+    {
+      "test": "7S4U:D coverage in [0,1]",
+      "passed": true,
+      "observed": 0.7647058823529411
+    },
+    {
+      "test": "7S4V:A scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        1368,
+        1368
+      ]
+    },
+    {
+      "test": "7S4V:A label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "A",
+        "A",
+        "1"
+      ]
+    },
+    {
+      "test": "7S4V:A coverage in [0,1]",
+      "passed": true,
+      "observed": 0.8201754385964912
+    },
+    {
+      "test": "7S4V:B scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        98,
+        98
+      ]
+    },
+    {
+      "test": "7S4V:B label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "B",
+        "B",
+        "2"
+      ]
+    },
+    {
+      "test": "7S4V:B coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4V:C scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        33,
+        33
+      ]
+    },
+    {
+      "test": "7S4V:C label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "C",
+        "C",
+        "3"
+      ]
+    },
+    {
+      "test": "7S4V:C coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4V:D scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        40,
+        40
+      ]
+    },
+    {
+      "test": "7S4V:D label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "D",
+        "D",
+        "4"
+      ]
+    },
+    {
+      "test": "7S4V:D coverage in [0,1]",
+      "passed": true,
+      "observed": 0.35
+    },
+    {
+      "test": "7S4X:A scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        1368,
+        1368
+      ]
+    },
+    {
+      "test": "7S4X:A label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "A",
+        "A",
+        "1"
+      ]
+    },
+    {
+      "test": "7S4X:A coverage in [0,1]",
+      "passed": true,
+      "observed": 0.9897660818713451
+    },
+    {
+      "test": "7S4X:B scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        98,
+        98
+      ]
+    },
+    {
+      "test": "7S4X:B label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "B",
+        "B",
+        "2"
+      ]
+    },
+    {
+      "test": "7S4X:B coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4X:C scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        16,
+        16
+      ]
+    },
+    {
+      "test": "7S4X:C label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "C",
+        "C",
+        "3"
+      ]
+    },
+    {
+      "test": "7S4X:C coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4X:D scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        20,
+        20
+      ]
+    },
+    {
+      "test": "7S4X:D label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "D",
+        "c",
+        "4"
+      ]
+    },
+    {
+      "test": "7S4X:D coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "7S4X:E scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        36,
+        36
+      ]
+    },
+    {
+      "test": "7S4X:E label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "E",
+        "D",
+        "5"
+      ]
+    },
+    {
+      "test": "7S4X:E coverage in [0,1]",
+      "passed": true,
+      "observed": 0.75
+    },
+    {
+      "test": "5F9R:A scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        1368,
+        1368
+      ]
+    },
+    {
+      "test": "5F9R:A label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "A",
+        "B",
+        "1"
+      ]
+    },
+    {
+      "test": "5F9R:A coverage in [0,1]",
+      "passed": true,
+      "observed": 0.9956140350877193
+    },
+    {
+      "test": "5F9R:B scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        118,
+        118
+      ]
+    },
+    {
+      "test": "5F9R:B label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "B",
+        "A",
+        "2"
+      ]
+    },
+    {
+      "test": "5F9R:B coverage in [0,1]",
+      "passed": true,
+      "observed": 0.9830508474576272
+    },
+    {
+      "test": "5F9R:C scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        30,
+        30
+      ]
+    },
+    {
+      "test": "5F9R:C label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "C",
+        "C",
+        "3"
+      ]
+    },
+    {
+      "test": "5F9R:C coverage in [0,1]",
+      "passed": true,
+      "observed": 1.0
+    },
+    {
+      "test": "5F9R:D scheme length equals deposited sequence",
+      "passed": true,
+      "observed": [
+        30,
+        30
+      ]
+    },
+    {
+      "test": "5F9R:D label/auth/entity retained",
+      "passed": true,
+      "observed": [
+        "D",
+        "D",
+        "4"
+      ]
+    },
+    {
+      "test": "5F9R:D coverage in [0,1]",
+      "passed": true,
+      "observed": 0.6333333333333333
+    },
+    {
+      "test": "7S4X TS label C and label D preserved independently",
+      "passed": true,
+      "observed": [
+        [
+          "C",
+          "C",
+          "CGTTTGTACTCCAGCG"
+        ],
+        [
+          "D",
+          "c",
+          "TCTCATCTTTATGCCAGAGC"
+        ]
+      ]
+    },
+    {
+      "test": "5F9R RNA position 1 preserves GTP chemistry and coordinate status",
+      "passed": true,
+      "observed": {
+        "label_seq_id": 1,
+        "auth_seq_id": "1",
+        "mon_id": "GTP",
+        "has_coordinates": true,
+        "atom_record_count": 32,
+        "models": [
+          "1"
+        ]
+      }
+    },
+    {
+      "test": "5F9R registered RNA length 118; 116 observed including polymer GTP",
+      "passed": true,
+      "observed": "scheme=118, coordinate-bearing=116"
+    }
+  ],
+  "note": "These are structural integrity checks; biological interpretation still requires source review."
+}

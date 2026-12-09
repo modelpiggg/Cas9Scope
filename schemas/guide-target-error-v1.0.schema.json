@@ -1,0 +1,50 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "duplex_schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Duplex Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Request Id"
+    },
+    "error_code": {
+      "enum": [
+        "invalid_input",
+        "unsupported_version",
+        "unsupported_parameter",
+        "candidate_limit_exceeded",
+        "internal_error"
+      ],
+      "title": "Error Code",
+      "type": "string"
+    },
+    "message_zh": {
+      "title": "Message Zh",
+      "type": "string"
+    },
+    "details": {
+      "additionalProperties": true,
+      "title": "Details",
+      "type": "object"
+    }
+  },
+  "required": [
+    "error_code",
+    "message_zh"
+  ],
+  "title": "GuideTargetDuplexError",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

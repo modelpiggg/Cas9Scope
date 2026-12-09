@@ -1,0 +1,7 @@
+5F9R deposited sequence/coordinate audit
+Guide candidate 20 nt (5'->3'): GGCGCAUAAAGAUGAGACGC
+Guide reverse complement (5'->3'): GCGTCTCATCTTTATGCGCC
+Target label C auth C (5'->3'): CTAATCGCCAGCGTCTCATCTTTATGCGCC
+Coordinate base sequence (- = registered but no coordinates): CTAATCGCCAGCGTCTCATCTTTATGCGCC
+Full-length equality flag: None
+Pair contacts are in alignment.json; not a final input-to-PDB mapping.

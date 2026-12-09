@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-01",
+  "sources": [
+    {
+      "name": "Bravo et al. 2022, Extended Data Table 1",
+      "url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+      "verified_date": "2026-12-01",
+      "status": "primary_table_transcribed; table includes 55-nt claim in Methods, but one listed 12-14MM NTS normalizes to 59 nt; discrepancy preserved"
+    },
+    {
+      "name": "Jiang et al. 2016, Structures of a CRISPR-Cas9 R-loop complex primed for DNA cleavage",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111852/",
+      "verified_date": "2026-12-01",
+      "status": "paper accessible; exact synthesized oligo sequences not recovered from article/supplement"
+    }
+  ],
+  "oligos": [
+    {
+      "oligo_id": "Bravo2022_on_target_TS",
+      "condition": "on_target",
+      "strand_role": "TS",
+      "paper_mismatch_positions": null,
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct tta tgc gtc agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCTCATCTTTATGCGTCAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_on_target_NTS",
+      "condition": "on_target",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": null,
+      "raw_sequence": "agc aga aat ctc tgc tga cgc ata aag atg aga cgc tgg agt aca aac gtc agc t",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTGACGCATAAAGATGAGACGCTGGAGTACAAACGTCAGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_6-8MM_TS",
+      "condition": "6-8MM",
+      "strand_role": "TS",
+      "paper_mismatch_positions": "6-8",
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc agt tct tta tgc gtc agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCAGTTCTTTATGCGTCAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_6-8MM_NTS",
+      "condition": "6-8MM",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": "6-8",
+      "raw_sequence": "agc aga aat ctc tgc tga cgc ata aag aac tga cgc tgg agt aca aac gtc agc tct cg",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTGACGCATAAAGAACTGACGCTGGAGTACAAACGTCAGCTCTCG",
+      "length_nt": 59,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_9-11MM_TS",
+      "condition": "9-11MM",
+      "strand_role": "TS",
+      "paper_mismatch_positions": "9-11",
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca aga tta tgc gtc agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCTCAAGATTATGCGTCAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_9-11MM_NTS",
+      "condition": "9-11MM",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": "9-11",
+      "raw_sequence": "agc aga aat ctc tgc tga cgc ata atc ttg aga cgc tgg agt aca aac gtc agc tct cg",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTGACGCATAATCTTGAGACGCTGGAGTACAAACGTCAGCTCTCG",
+      "length_nt": 59,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_12-14MM_TS",
+      "condition": "12-14MM",
+      "strand_role": "TS",
+      "paper_mismatch_positions": "12-14",
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct aat tgc gtc agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGTCAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_12-14MM_NTS",
+      "condition": "12-14MM",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": "12-14",
+      "raw_sequence": "agc aga aat ctc tgc tga cgc aat tag atg aga cgc tgg agt aca aac gtc agc tct cg",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTGACGCAATTAGATGAGACGCTGGAGTACAAACGTCAGCTCTCG",
+      "length_nt": 59,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_15-17MM_TS",
+      "condition": "15-17MM",
+      "strand_role": "TS",
+      "paper_mismatch_positions": "15-17",
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct tta acg gtc agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCTCATCTTTAACGGTCAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_15-17MM_NTS",
+      "condition": "15-17MM",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": "15-17",
+      "raw_sequence": "agc aga aat ctc tgc tga cgc ccg tta aag atg aga cgc tgg agt aca aac gtc agc tct cg",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTGACGCCCGTTAAAGATGAGACGCTGGAGTACAAACGTCAGCTCTCG",
+      "length_nt": 62,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_18-20MM_TS",
+      "condition": "18-20MM",
+      "strand_role": "TS",
+      "paper_mismatch_positions": "18-20",
+      "raw_sequence": "/6-FAM/agc tga cgt ttg tac tcc agc gtc tca tct tta tgc cag agc aga gat ttc tgc t",
+      "normalized_sequence_5_to_3": "AGCTGACGTTTGTACTCCAGCGTCTCATCTTTATGCCAGAGCAGAGATTTCTGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    },
+    {
+      "oligo_id": "Bravo2022_18-20MM_NTS",
+      "condition": "18-20MM",
+      "strand_role": "NTS",
+      "paper_mismatch_positions": "18-20",
+      "raw_sequence": "agc aga aat ctc tgc tct ggc ata aag atg aga cgc tgg agt aca aac gtc agc t",
+      "normalized_sequence_5_to_3": "AGCAGAAATCTCTGCTCTGGCATAAAGATGAGACGCTGGAGTACAAACGTCAGCT",
+      "length_nt": 55,
+      "source_url": "https://www.nature.com/articles/s41586-022-04470-1.pdf#page=20",
+      "source_location": "Nature Extended Data Table 1",
+      "verification_status": "transcribed_from_primary_pdf; length retained as printed; no correction applied"
+    }
+  ],
+  "guide_construct": {
+    "id": "Bravo2022_sgRNA_construct",
+    "raw_sequence": "GACGCAUAAAGUAGACGC + 80-mer SpCas9 scaffold",
+    "normalized_spacer": "GACGCAUAAAGUAGACGC",
+    "full_sequence": null,
+    "status": "partial_source_sequence_only",
+    "source": "Nature Extended Data Table 1; full scaffold bases are not printed in the table"
+  }
+}

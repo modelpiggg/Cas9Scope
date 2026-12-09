@@ -1,0 +1,1931 @@
+{
+  "schema_version": "1.0",
+  "mapping_status": "exact_unique",
+  "candidates": [
+    {
+      "schema_version": "1.0",
+      "mapping_id": "7S4U_C_forward_5_to_3_0",
+      "mapping_status": "exact_unique",
+      "input": {
+        "raw_sequence": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+        "normalized_sequence": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+        "molecule_type": "DNA",
+        "direction": "5_to_3",
+        "sha256": "2d47aacc5fc65a04a9d8ae03e78edeeda97aaf4dfaaa5b979a431cbf99769aeb"
+      },
+      "reference": {
+        "pdb_id": "7S4U",
+        "label_asym_id": "C",
+        "auth_asym_id": "C",
+        "entity_id": "3",
+        "role": "TS",
+        "sequence_source": "PDB_deposited_polymer",
+        "logical_strand_id": "TS",
+        "segment_id": null
+      },
+      "alignment": {
+        "method": "exact",
+        "orientation": "forward_5_to_3",
+        "alignment_length": 36,
+        "mismatch_count": 0,
+        "gap_count": 0,
+        "input_coverage": 1.0,
+        "reference_coverage": 1.0,
+        "score": null,
+        "optimal_alignment_count": 1,
+        "parameters": {},
+        "columns": [
+          {
+            "alignment_column": 1,
+            "input_position": 1,
+            "reference_position": 1,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "1",
+            "auth_seq_id": null,
+            "coordinate_status": "unobserved",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 2,
+            "input_position": 2,
+            "reference_position": 2,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "2",
+            "auth_seq_id": null,
+            "coordinate_status": "unobserved",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 3,
+            "input_position": 3,
+            "reference_position": 3,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "3",
+            "auth_seq_id": null,
+            "coordinate_status": "unobserved",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 4,
+            "input_position": 4,
+            "reference_position": 4,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "4",
+            "auth_seq_id": null,
+            "coordinate_status": "unobserved",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 5,
+            "input_position": 5,
+            "reference_position": 5,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "5",
+            "auth_seq_id": "7",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 6,
+            "input_position": 6,
+            "reference_position": 6,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "6",
+            "auth_seq_id": "8",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 7,
+            "input_position": 7,
+            "reference_position": 7,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "7",
+            "auth_seq_id": "9",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 8,
+            "input_position": 8,
+            "reference_position": 8,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "8",
+            "auth_seq_id": "10",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 9,
+            "input_position": 9,
+            "reference_position": 9,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "9",
+            "auth_seq_id": "11",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 10,
+            "input_position": 10,
+            "reference_position": 10,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "10",
+            "auth_seq_id": "12",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 11,
+            "input_position": 11,
+            "reference_position": 11,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "11",
+            "auth_seq_id": "13",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 12,
+            "input_position": 12,
+            "reference_position": 12,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "12",
+            "auth_seq_id": "14",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 13,
+            "input_position": 13,
+            "reference_position": 13,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "13",
+            "auth_seq_id": "15",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 14,
+            "input_position": 14,
+            "reference_position": 14,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "14",
+            "auth_seq_id": "16",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 15,
+            "input_position": 15,
+            "reference_position": 15,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "15",
+            "auth_seq_id": "17",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 16,
+            "input_position": 16,
+            "reference_position": 16,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "16",
+            "auth_seq_id": "18",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 17,
+            "input_position": 17,
+            "reference_position": 17,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "17",
+            "auth_seq_id": "19",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 18,
+            "input_position": 18,
+            "reference_position": 18,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "18",
+            "auth_seq_id": "20",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 19,
+            "input_position": 19,
+            "reference_position": 19,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "19",
+            "auth_seq_id": "21",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 20,
+            "input_position": 20,
+            "reference_position": 20,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "20",
+            "auth_seq_id": "22",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 21,
+            "input_position": 21,
+            "reference_position": 21,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "21",
+            "auth_seq_id": "23",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 22,
+            "input_position": 22,
+            "reference_position": 22,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "22",
+            "auth_seq_id": "24",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 23,
+            "input_position": 23,
+            "reference_position": 23,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "23",
+            "auth_seq_id": "25",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 24,
+            "input_position": 24,
+            "reference_position": 24,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "24",
+            "auth_seq_id": "26",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 25,
+            "input_position": 25,
+            "reference_position": 25,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "25",
+            "auth_seq_id": "27",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 26,
+            "input_position": 26,
+            "reference_position": 26,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "26",
+            "auth_seq_id": "28",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 27,
+            "input_position": 27,
+            "reference_position": 27,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "27",
+            "auth_seq_id": "29",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 28,
+            "input_position": 28,
+            "reference_position": 28,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "28",
+            "auth_seq_id": "30",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 29,
+            "input_position": 29,
+            "reference_position": 29,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "29",
+            "auth_seq_id": "31",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 30,
+            "input_position": 30,
+            "reference_position": 30,
+            "input_symbol": "A",
+            "reference_symbol": "A",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "30",
+            "auth_seq_id": "32",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 31,
+            "input_position": 31,
+            "reference_position": 31,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "31",
+            "auth_seq_id": "33",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 32,
+            "input_position": 32,
+            "reference_position": 32,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "32",
+            "auth_seq_id": "34",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 33,
+            "input_position": 33,
+            "reference_position": 33,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "33",
+            "auth_seq_id": "35",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 34,
+            "input_position": 34,
+            "reference_position": 34,
+            "input_symbol": "C",
+            "reference_symbol": "C",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "34",
+            "auth_seq_id": "36",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 35,
+            "input_position": 35,
+            "reference_position": 35,
+            "input_symbol": "G",
+            "reference_symbol": "G",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "35",
+            "auth_seq_id": "37",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          },
+          {
+            "alignment_column": 36,
+            "input_position": 36,
+            "reference_position": 36,
+            "input_symbol": "T",
+            "reference_symbol": "T",
+            "operation": "match",
+            "base_relation": "identical",
+            "mapping_block_id": "block_001",
+            "label_seq_id": "36",
+            "auth_seq_id": "38",
+            "coordinate_status": "observed",
+            "mapping_status": "exact_unique",
+            "mapping_orientation": "forward_5_to_3",
+            "mapping_method": "exact",
+            "source_reference": {
+              "kind": "PDB_deposited_polymer",
+              "pdb_id": "7S4U",
+              "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+            }
+          }
+        ]
+      },
+      "positions": [
+        {
+          "input_position": 1,
+          "alignment_column": 1,
+          "reference_position": 1,
+          "label_seq_id": "1",
+          "auth_seq_id": null,
+          "mapping_status": "exact_unique",
+          "coordinate_status": "unobserved",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 2,
+          "alignment_column": 2,
+          "reference_position": 2,
+          "label_seq_id": "2",
+          "auth_seq_id": null,
+          "mapping_status": "exact_unique",
+          "coordinate_status": "unobserved",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 3,
+          "alignment_column": 3,
+          "reference_position": 3,
+          "label_seq_id": "3",
+          "auth_seq_id": null,
+          "mapping_status": "exact_unique",
+          "coordinate_status": "unobserved",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 4,
+          "alignment_column": 4,
+          "reference_position": 4,
+          "label_seq_id": "4",
+          "auth_seq_id": null,
+          "mapping_status": "exact_unique",
+          "coordinate_status": "unobserved",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 5,
+          "alignment_column": 5,
+          "reference_position": 5,
+          "label_seq_id": "5",
+          "auth_seq_id": "7",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 6,
+          "alignment_column": 6,
+          "reference_position": 6,
+          "label_seq_id": "6",
+          "auth_seq_id": "8",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 7,
+          "alignment_column": 7,
+          "reference_position": 7,
+          "label_seq_id": "7",
+          "auth_seq_id": "9",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 8,
+          "alignment_column": 8,
+          "reference_position": 8,
+          "label_seq_id": "8",
+          "auth_seq_id": "10",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 9,
+          "alignment_column": 9,
+          "reference_position": 9,
+          "label_seq_id": "9",
+          "auth_seq_id": "11",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 10,
+          "alignment_column": 10,
+          "reference_position": 10,
+          "label_seq_id": "10",
+          "auth_seq_id": "12",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 11,
+          "alignment_column": 11,
+          "reference_position": 11,
+          "label_seq_id": "11",
+          "auth_seq_id": "13",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 12,
+          "alignment_column": 12,
+          "reference_position": 12,
+          "label_seq_id": "12",
+          "auth_seq_id": "14",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 13,
+          "alignment_column": 13,
+          "reference_position": 13,
+          "label_seq_id": "13",
+          "auth_seq_id": "15",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 14,
+          "alignment_column": 14,
+          "reference_position": 14,
+          "label_seq_id": "14",
+          "auth_seq_id": "16",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 15,
+          "alignment_column": 15,
+          "reference_position": 15,
+          "label_seq_id": "15",
+          "auth_seq_id": "17",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 16,
+          "alignment_column": 16,
+          "reference_position": 16,
+          "label_seq_id": "16",
+          "auth_seq_id": "18",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 17,
+          "alignment_column": 17,
+          "reference_position": 17,
+          "label_seq_id": "17",
+          "auth_seq_id": "19",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 18,
+          "alignment_column": 18,
+          "reference_position": 18,
+          "label_seq_id": "18",
+          "auth_seq_id": "20",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 19,
+          "alignment_column": 19,
+          "reference_position": 19,
+          "label_seq_id": "19",
+          "auth_seq_id": "21",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 20,
+          "alignment_column": 20,
+          "reference_position": 20,
+          "label_seq_id": "20",
+          "auth_seq_id": "22",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 21,
+          "alignment_column": 21,
+          "reference_position": 21,
+          "label_seq_id": "21",
+          "auth_seq_id": "23",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 22,
+          "alignment_column": 22,
+          "reference_position": 22,
+          "label_seq_id": "22",
+          "auth_seq_id": "24",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 23,
+          "alignment_column": 23,
+          "reference_position": 23,
+          "label_seq_id": "23",
+          "auth_seq_id": "25",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 24,
+          "alignment_column": 24,
+          "reference_position": 24,
+          "label_seq_id": "24",
+          "auth_seq_id": "26",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 25,
+          "alignment_column": 25,
+          "reference_position": 25,
+          "label_seq_id": "25",
+          "auth_seq_id": "27",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 26,
+          "alignment_column": 26,
+          "reference_position": 26,
+          "label_seq_id": "26",
+          "auth_seq_id": "28",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 27,
+          "alignment_column": 27,
+          "reference_position": 27,
+          "label_seq_id": "27",
+          "auth_seq_id": "29",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 28,
+          "alignment_column": 28,
+          "reference_position": 28,
+          "label_seq_id": "28",
+          "auth_seq_id": "30",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 29,
+          "alignment_column": 29,
+          "reference_position": 29,
+          "label_seq_id": "29",
+          "auth_seq_id": "31",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 30,
+          "alignment_column": 30,
+          "reference_position": 30,
+          "label_seq_id": "30",
+          "auth_seq_id": "32",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 31,
+          "alignment_column": 31,
+          "reference_position": 31,
+          "label_seq_id": "31",
+          "auth_seq_id": "33",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 32,
+          "alignment_column": 32,
+          "reference_position": 32,
+          "label_seq_id": "32",
+          "auth_seq_id": "34",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 33,
+          "alignment_column": 33,
+          "reference_position": 33,
+          "label_seq_id": "33",
+          "auth_seq_id": "35",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 34,
+          "alignment_column": 34,
+          "reference_position": 34,
+          "label_seq_id": "34",
+          "auth_seq_id": "36",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 35,
+          "alignment_column": 35,
+          "reference_position": 35,
+          "label_seq_id": "35",
+          "auth_seq_id": "37",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        },
+        {
+          "input_position": 36,
+          "alignment_column": 36,
+          "reference_position": 36,
+          "label_seq_id": "36",
+          "auth_seq_id": "38",
+          "mapping_status": "exact_unique",
+          "coordinate_status": "observed",
+          "mapping_orientation": "forward_5_to_3",
+          "mapping_method": "exact",
+          "mapping_block_id": "block_001",
+          "source_reference": {
+            "kind": "PDB_deposited_polymer",
+            "pdb_id": "7S4U",
+            "file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3"
+          }
+        }
+      ],
+      "viewer_selections": [
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "5",
+          "auth_asym_id": "C",
+          "auth_seq_id": "7",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "6",
+          "auth_asym_id": "C",
+          "auth_seq_id": "8",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "7",
+          "auth_asym_id": "C",
+          "auth_seq_id": "9",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "8",
+          "auth_asym_id": "C",
+          "auth_seq_id": "10",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "9",
+          "auth_asym_id": "C",
+          "auth_seq_id": "11",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "10",
+          "auth_asym_id": "C",
+          "auth_seq_id": "12",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "11",
+          "auth_asym_id": "C",
+          "auth_seq_id": "13",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "12",
+          "auth_asym_id": "C",
+          "auth_seq_id": "14",
+          "insertion_code": "",
+          "component_id": "DA",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "13",
+          "auth_asym_id": "C",
+          "auth_seq_id": "15",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "14",
+          "auth_asym_id": "C",
+          "auth_seq_id": "16",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "15",
+          "auth_asym_id": "C",
+          "auth_seq_id": "17",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "16",
+          "auth_asym_id": "C",
+          "auth_seq_id": "18",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "17",
+          "auth_asym_id": "C",
+          "auth_seq_id": "19",
+          "insertion_code": "",
+          "component_id": "DA",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "18",
+          "auth_asym_id": "C",
+          "auth_seq_id": "20",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "19",
+          "auth_asym_id": "C",
+          "auth_seq_id": "21",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "20",
+          "auth_asym_id": "C",
+          "auth_seq_id": "22",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "21",
+          "auth_asym_id": "C",
+          "auth_seq_id": "23",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "22",
+          "auth_asym_id": "C",
+          "auth_seq_id": "24",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "23",
+          "auth_asym_id": "C",
+          "auth_seq_id": "25",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "24",
+          "auth_asym_id": "C",
+          "auth_seq_id": "26",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "25",
+          "auth_asym_id": "C",
+          "auth_seq_id": "27",
+          "insertion_code": "",
+          "component_id": "DA",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "26",
+          "auth_asym_id": "C",
+          "auth_seq_id": "28",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "27",
+          "auth_asym_id": "C",
+          "auth_seq_id": "29",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "28",
+          "auth_asym_id": "C",
+          "auth_seq_id": "30",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "29",
+          "auth_asym_id": "C",
+          "auth_seq_id": "31",
+          "insertion_code": "",
+          "component_id": "DA",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "30",
+          "auth_asym_id": "C",
+          "auth_seq_id": "32",
+          "insertion_code": "",
+          "component_id": "DA",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "31",
+          "auth_asym_id": "C",
+          "auth_seq_id": "33",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "32",
+          "auth_asym_id": "C",
+          "auth_seq_id": "34",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "33",
+          "auth_asym_id": "C",
+          "auth_seq_id": "35",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "34",
+          "auth_asym_id": "C",
+          "auth_seq_id": "36",
+          "insertion_code": "",
+          "component_id": "DC",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "35",
+          "auth_asym_id": "C",
+          "auth_seq_id": "37",
+          "insertion_code": "",
+          "component_id": "DG",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        },
+        {
+          "pdb_id": "7S4U",
+          "model_id": "1",
+          "model_index": 0,
+          "label_asym_id": "C",
+          "label_seq_id": "36",
+          "auth_asym_id": "C",
+          "auth_seq_id": "38",
+          "insertion_code": "",
+          "component_id": "DT",
+          "residue_selection": true,
+          "atom_names": [],
+          "coordinate_status": "observed",
+          "coordinate_presence": true
+        }
+      ],
+      "highlight_ranges": [
+        {
+          "model_id": "1",
+          "label_asym_id": "C",
+          "label_seq_id_start": "5",
+          "label_seq_id_end": "36"
+        }
+      ],
+      "confidence": {
+        "level": "high",
+        "evidence_factors": [
+          "chain_role_confidence:high",
+          "mapping_status:exact_unique",
+          "coordinate_mapped:32"
+        ],
+        "not_a_probability": true
+      },
+      "provenance": {
+        "adapter_version": "1.0.0",
+        "algorithm_version": "0.1.0",
+        "reference_file_sha256": "0f231077b86989930d1cdfa9f124fd09253c6747cdbd703f570bd40677fbc9f3",
+        "generated_at": "2026-12-01T14:17:23.806023+00:00"
+      }
+    }
+  ],
+  "provenance": {
+    "schema_version": "1.0",
+    "adapter_version": "1.0.0",
+    "generator": "cas9scope_mapping 0.1.0",
+    "source_files": {
+      "data/manifests/chain_role_manifest.json": "75eac7a044962ec0ddb3cdf0ea6c2b287d5c648df5dbe022be2238543e219eb0",
+      "data/reports/residue_coordinate_inventory.csv": "eebdff9ca539f1d2752eeeb241e68d396056a0dbdda650a9eb4f7db60029ed4e",
+      "data/structures/7S4U.metadata.json": "90d345624eb04fe8dc9744b62839177cc3fbf864e9f74549fc40efc56afb6669",
+      "data/structures/7S4V.metadata.json": "e49634e09ee3f5847486a689567c4927d7c2804797a84c4aba7c388483b1dc97",
+      "data/structures/7S4X.metadata.json": "1c53fa0049e4277f843f4d87564790ea141a19bc1edf42df53fddd99e1a8785c",
+      "data/structures/5F9R.metadata.json": "0958800a01389a110c30395bb6a45a68cf3edb5e1af73893c7f36f7c1b4e19a1"
+    },
+    "generated_at": "2026-12-01T14:17:23.806037+00:00"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "label_asym_id": "A",
+    "auth_asym_id": [
+      "A"
+    ],
+    "auth_asym_id_candidates": [
+      "A"
+    ],
+    "entity_id": "1",
+    "entity_description": "CRISPR-associated endonuclease Cas9/Csn1",
+    "polymer_type": "polypeptide(L)",
+    "polymer_sequence": "MDKKYSIGLDIGTNSVGWAVITDEYKVPSKKFKVLGNTDRHSIKKNLIGALLFDSGETAEATRLKRTARRRYTRRKNRICYLQEIFSNEMAKVDDSFFHRLEESFLVEEDKKHERHPIFGNIVDEVAYHEKYPTIYHLRKKLVDSTDKADLRLIYLALAHMIKFRGHFLIEGDLNPDNSDVDKLFIQLVQTYNQLFEENPINASGVDAKAILSARLSKSRRLENLIAQLPGEKKNGLFGNLIALSLGLTPNFKSNFDLAEDAKLQLSKDTYDDDLDNLLAQIGDQYADLFLAAKNLSDAILLSDILRVNTEITKAPLSASMIKRYDEHHQDLTLLKALVRQQLPEKYKEIFFDQSKNGYAGYIDGGASQEEFYKFIKPILEKMDGTEELLVKLNREDLLRKQRTFDNGSIPHQIHLGELHAILRRQEDFYPFLKDNREKIEKILTFRIPYYVGPLARGNSRFAWMTRKSEETITPWNFEEVVDKGASAQSFIERMTNFDKNLPNEKVLPKHSLLYEYFTVYNELTKVKYVTEGMRKPAFLSGEQKKAIVDLLFKTNRKVTVKQLKEDYFKKIECFDSVEISGVEDRFNASLGTYHDLLKIIKDKDFLDNEENEDILEDIVLTLTLFEDREMIEERLKTYAHLFDDKVMKQLKRRRYTGWGRLSRKLINGIRDKQSGKTILDFLKSDGFANRNFMQLIHDDSLTFKEDIQKAQVSGQGDSLHEHIANLAGSPAIKKGILQTVKVVDELVKVMGRHKPENIVIEMARENQTTQKGQKNSRERMKRIEEGIKELGSQILKEHPVENTQLQNEKLYLYYLQNGRDMYVDQELDINRLSDYDVDHIVPQSFLKDDSIDNKVLTRSDKNRGKSDNVPSEEVVKKMKNYWRQLLNAKLITQRKFDNLTKAERGGLSELDKAGFIKRQLVETRQITKHVAQILDSRMNTKYDENDKLIREVKVITLKSKLVSDFRKDFQFYKVREINNYHHAHDAYLNAVVGTALIKKYPKLESEFVYGDYKVYDVRKMIAKSEQEIGKATAKYFFYSNIMNFFKTEITLANGEIRKRPLIETNGETGEIVWDKGRDFATVRKVLSMPQVNIVKKTEVQTGGFSKESILPKRNSDKLIARKKDWDPKKYGGFDSPTVAYSVLVVAKVEKGKSKKLKSVKELLGITIMERSSFEKNPIDFLEAKGYKEVKKDLIIKLPKYSLFELENGRKRMLASAGELQKGNELALPSKYVNFLYLASHYEKLKGSPEDNEQKQLFVEQHKHYLDEIIEQISEFSKRVILADANLDKVLSAYNKHRDKPIREQAENIIHLFTLTNLGAPAAFKYFDTTIDRKRYTSTKEVLDATLIHQSITGLYETRIDLSQLGGD",
+    "polymer_sequence_length": 1368,
+    "scheme_residue_count": 1368,
+    "residues_with_coordinates": 1092,
+    "coordinate_coverage_fraction": 0.798246,
+    "coordinate_atom_count_all_models": 8928
+  },
+  {
+    "label_asym_id": "B",
+    "auth_asym_id": [
+      "B"
+    ],
+    "auth_asym_id_candidates": [
+      "B"
+    ],
+    "entity_id": "2",
+    "entity_description": "gRNA",
+    "polymer_type": "polyribonucleotide",
+    "polymer_sequence": "ACGCAUAAAGAUGAGACGCGUUUUAGAGCUAGAAAUAGCAAGUUAAAAUAAGGCUAGUCCGUUAUCAACUUGAAAAAGUGGCACCGAGUCGGUGCUU",
+    "polymer_sequence_length": 97,
+    "scheme_residue_count": 97,
+    "residues_with_coordinates": 97,
+    "coordinate_coverage_fraction": 1.0,
+    "coordinate_atom_count_all_models": 2080
+  },
+  {
+    "label_asym_id": "C",
+    "auth_asym_id": [
+      "C"
+    ],
+    "auth_asym_id_candidates": [
+      "C"
+    ],
+    "entity_id": "3",
+    "entity_description": "Target strand",
+    "polymer_type": "polydeoxyribonucleotide",
+    "polymer_sequence": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+    "polymer_sequence_length": 36,
+    "scheme_residue_count": 36,
+    "residues_with_coordinates": 32,
+    "coordinate_coverage_fraction": 0.888889,
+    "coordinate_atom_count_all_models": 648
+  },
+  {
+    "label_asym_id": "D",
+    "auth_asym_id": [
+      "D"
+    ],
+    "auth_asym_id_candidates": [
+      "D"
+    ],
+    "entity_id": "4",
+    "entity_description": "Non-target strand",
+    "polymer_type": "polydeoxyribonucleotide",
+    "polymer_sequence": "TGGAGTACAAACGTCAG",
+    "polymer_sequence_length": 17,
+    "scheme_residue_count": 17,
+    "residues_with_coordinates": 13,
+    "coordinate_coverage_fraction": 0.764706,
+    "coordinate_atom_count_all_models": 271
+  }
+]

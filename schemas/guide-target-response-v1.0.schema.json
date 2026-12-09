@@ -1,0 +1,888 @@
+{
+  "$defs": {
+    "DuplexAlignmentColumn": {
+      "additionalProperties": false,
+      "properties": {
+        "alignment_column": {
+          "minimum": 1,
+          "title": "Alignment Column",
+          "type": "integer"
+        },
+        "operation": {
+          "enum": [
+            "paired_column",
+            "guide_only_gap",
+            "target_only_gap"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "guide_position_5_to_3": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Guide Position 5 To 3"
+        },
+        "guide_base_raw": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Guide Base Raw"
+        },
+        "guide_base_normalized": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Guide Base Normalized"
+        },
+        "target_position_5_to_3": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Target Position 5 To 3"
+        },
+        "target_base_raw": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Target Base Raw"
+        },
+        "target_base_normalized": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Target Base Normalized"
+        },
+        "target_interval_local_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Target Interval Local Position"
+        },
+        "pair_relation": {
+          "enum": [
+            "wc_compatible",
+            "definite_mismatch",
+            "ambiguous_pair",
+            "no_canonical_pair_possible",
+            "unpaired"
+          ],
+          "title": "Pair Relation",
+          "type": "string"
+        },
+        "base_certainty": {
+          "enum": [
+            "definite",
+            "ambiguous",
+            "not_applicable"
+          ],
+          "title": "Base Certainty",
+          "type": "string"
+        },
+        "pam_proximal_position": {
+          "title": "Pam Proximal Position",
+          "type": "null"
+        }
+      },
+      "required": [
+        "alignment_column",
+        "operation",
+        "guide_position_5_to_3",
+        "guide_base_raw",
+        "guide_base_normalized",
+        "target_position_5_to_3",
+        "target_base_raw",
+        "target_base_normalized",
+        "target_interval_local_position",
+        "pair_relation",
+        "base_certainty",
+        "pam_proximal_position"
+      ],
+      "title": "DuplexAlignmentColumn",
+      "type": "object"
+    },
+    "DuplexAnchor": {
+      "additionalProperties": false,
+      "properties": {
+        "alignment_column": {
+          "minimum": 1,
+          "title": "Alignment Column",
+          "type": "integer"
+        },
+        "guide_position_5_to_3": {
+          "minimum": 1,
+          "title": "Guide Position 5 To 3",
+          "type": "integer"
+        },
+        "target_position_5_to_3": {
+          "minimum": 1,
+          "title": "Target Position 5 To 3",
+          "type": "integer"
+        },
+        "pair_relation": {
+          "enum": [
+            "wc_compatible",
+            "definite_mismatch",
+            "ambiguous_pair",
+            "no_canonical_pair_possible"
+          ],
+          "title": "Pair Relation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "alignment_column",
+        "guide_position_5_to_3",
+        "target_position_5_to_3",
+        "pair_relation"
+      ],
+      "title": "DuplexAnchor",
+      "type": "object"
+    },
+    "DuplexBulgeCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "candidate_type": {
+          "enum": [
+            "putative_rna_bulge",
+            "putative_dna_bulge"
+          ],
+          "title": "Candidate Type",
+          "type": "string"
+        },
+        "gap_run_id": {
+          "title": "Gap Run Id",
+          "type": "string"
+        },
+        "anchors": {
+          "items": {
+            "$ref": "#/$defs/DuplexAnchor"
+          },
+          "title": "Anchors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "event_id",
+        "candidate_type",
+        "gap_run_id",
+        "anchors"
+      ],
+      "title": "DuplexBulgeCandidate",
+      "type": "object"
+    },
+    "DuplexCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "alignment_score": {
+          "title": "Alignment Score",
+          "type": "integer"
+        },
+        "optimal_traceback_signature": {
+          "title": "Optimal Traceback Signature",
+          "type": "string"
+        },
+        "alignment_columns": {
+          "items": {
+            "$ref": "#/$defs/DuplexAlignmentColumn"
+          },
+          "title": "Alignment Columns",
+          "type": "array"
+        },
+        "position_mappings": {
+          "$ref": "#/$defs/DuplexPositionMappings"
+        },
+        "mismatch_runs": {
+          "items": {
+            "$ref": "#/$defs/DuplexMismatchRun"
+          },
+          "title": "Mismatch Runs",
+          "type": "array"
+        },
+        "gap_runs": {
+          "items": {
+            "$ref": "#/$defs/DuplexGapRun"
+          },
+          "title": "Gap Runs",
+          "type": "array"
+        },
+        "bulge_candidates": {
+          "items": {
+            "$ref": "#/$defs/DuplexBulgeCandidate"
+          },
+          "title": "Bulge Candidates",
+          "type": "array"
+        },
+        "summary": {
+          "$ref": "#/$defs/DuplexCandidateSummary"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "alignment_score",
+        "optimal_traceback_signature",
+        "alignment_columns",
+        "position_mappings",
+        "mismatch_runs",
+        "gap_runs",
+        "bulge_candidates",
+        "summary"
+      ],
+      "title": "DuplexCandidate",
+      "type": "object"
+    },
+    "DuplexCandidateSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "input_guide_length": {
+          "title": "Input Guide Length",
+          "type": "integer"
+        },
+        "input_target_interval_length": {
+          "title": "Input Target Interval Length",
+          "type": "integer"
+        },
+        "two_sided_alignment_column_count": {
+          "title": "Two Sided Alignment Column Count",
+          "type": "integer"
+        },
+        "guide_positions_in_two_sided_columns": {
+          "title": "Guide Positions In Two Sided Columns",
+          "type": "integer"
+        },
+        "target_positions_in_two_sided_columns": {
+          "title": "Target Positions In Two Sided Columns",
+          "type": "integer"
+        },
+        "two_sided_alignment_coverage_status": {
+          "enum": [
+            "all_positions_have_two_sided_columns",
+            "some_positions_without_two_sided_column"
+          ],
+          "title": "Two Sided Alignment Coverage Status",
+          "type": "string"
+        },
+        "alignment_consumption_status": {
+          "const": "all_interval_positions_consumed",
+          "title": "Alignment Consumption Status",
+          "type": "string"
+        },
+        "pair_relation_counts": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Pair Relation Counts",
+          "type": "object"
+        },
+        "definite_mismatch_count": {
+          "title": "Definite Mismatch Count",
+          "type": "integer"
+        },
+        "algorithmic_gap_run_count": {
+          "title": "Algorithmic Gap Run Count",
+          "type": "integer"
+        },
+        "putative_bulge_candidate_count": {
+          "title": "Putative Bulge Candidate Count",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "input_guide_length",
+        "input_target_interval_length",
+        "two_sided_alignment_column_count",
+        "guide_positions_in_two_sided_columns",
+        "target_positions_in_two_sided_columns",
+        "two_sided_alignment_coverage_status",
+        "alignment_consumption_status",
+        "pair_relation_counts",
+        "definite_mismatch_count",
+        "algorithmic_gap_run_count",
+        "putative_bulge_candidate_count"
+      ],
+      "title": "DuplexCandidateSummary",
+      "type": "object"
+    },
+    "DuplexGapRun": {
+      "additionalProperties": false,
+      "properties": {
+        "gap_run_id": {
+          "title": "Gap Run Id",
+          "type": "string"
+        },
+        "gap_side": {
+          "enum": [
+            "guide",
+            "target"
+          ],
+          "title": "Gap Side",
+          "type": "string"
+        },
+        "alignment_columns": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Alignment Columns",
+          "type": "array"
+        },
+        "guide_positions_5_to_3": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Guide Positions 5 To 3",
+          "type": "array"
+        },
+        "target_positions_5_to_3": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Target Positions 5 To 3",
+          "type": "array"
+        },
+        "terminal_status": {
+          "enum": [
+            "terminal",
+            "internal"
+          ],
+          "title": "Terminal Status",
+          "type": "string"
+        },
+        "bulge_candidate": {
+          "title": "Bulge Candidate",
+          "type": "boolean"
+        },
+        "candidate_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "putative_rna_bulge",
+                "putative_dna_bulge"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Candidate Type"
+        },
+        "anchors": {
+          "items": {
+            "$ref": "#/$defs/DuplexAnchor"
+          },
+          "title": "Anchors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "gap_run_id",
+        "gap_side",
+        "alignment_columns",
+        "guide_positions_5_to_3",
+        "target_positions_5_to_3",
+        "terminal_status",
+        "bulge_candidate",
+        "candidate_type",
+        "anchors"
+      ],
+      "title": "DuplexGapRun",
+      "type": "object"
+    },
+    "DuplexGuideSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "sequence_raw": {
+          "title": "Sequence Raw",
+          "type": "string"
+        },
+        "sequence_normalized": {
+          "title": "Sequence Normalized",
+          "type": "string"
+        },
+        "molecule_type": {
+          "const": "RNA",
+          "title": "Molecule Type",
+          "type": "string"
+        },
+        "source": {
+          "const": "user_supplied",
+          "title": "Source",
+          "type": "string"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Reference"
+        },
+        "source_completeness": {
+          "const": "complete",
+          "title": "Source Completeness",
+          "type": "string"
+        },
+        "completeness_basis": {
+          "const": "user_declared",
+          "title": "Completeness Basis",
+          "type": "string"
+        },
+        "source_sequence_status": {
+          "const": "not_assessed",
+          "title": "Source Sequence Status",
+          "type": "string"
+        },
+        "orientation": {
+          "const": "5_to_3",
+          "title": "Orientation",
+          "type": "string"
+        },
+        "orientation_evidence": {
+          "const": "user_declared",
+          "title": "Orientation Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sequence_raw",
+        "sequence_normalized",
+        "molecule_type",
+        "source",
+        "source_reference",
+        "source_completeness",
+        "completeness_basis",
+        "source_sequence_status",
+        "orientation",
+        "orientation_evidence"
+      ],
+      "title": "DuplexGuideSummary",
+      "type": "object"
+    },
+    "DuplexMismatchRun": {
+      "additionalProperties": false,
+      "properties": {
+        "guide_positions_5_to_3": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Guide Positions 5 To 3",
+          "type": "array"
+        },
+        "target_positions_5_to_3": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Target Positions 5 To 3",
+          "type": "array"
+        },
+        "alignment_columns": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Alignment Columns",
+          "type": "array"
+        }
+      },
+      "required": [
+        "guide_positions_5_to_3",
+        "target_positions_5_to_3",
+        "alignment_columns"
+      ],
+      "title": "DuplexMismatchRun",
+      "type": "object"
+    },
+    "DuplexPamAnnotation": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "const": "unknown",
+          "title": "Status",
+          "type": "string"
+        },
+        "pam_proximal_position": {
+          "title": "Pam Proximal Position",
+          "type": "null"
+        },
+        "pam_distal_position": {
+          "title": "Pam Distal Position",
+          "type": "null"
+        }
+      },
+      "required": [
+        "status",
+        "pam_proximal_position",
+        "pam_distal_position"
+      ],
+      "title": "DuplexPamAnnotation",
+      "type": "object"
+    },
+    "DuplexPositionMapRow": {
+      "additionalProperties": false,
+      "properties": {
+        "position_5_to_3": {
+          "minimum": 1,
+          "title": "Position 5 To 3",
+          "type": "integer"
+        },
+        "alignment_column": {
+          "minimum": 1,
+          "title": "Alignment Column",
+          "type": "integer"
+        },
+        "operation": {
+          "enum": [
+            "paired_column",
+            "guide_only_gap",
+            "target_only_gap"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "interval_local_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Interval Local Position"
+        }
+      },
+      "required": [
+        "position_5_to_3",
+        "alignment_column",
+        "operation"
+      ],
+      "title": "DuplexPositionMapRow",
+      "type": "object"
+    },
+    "DuplexPositionMappings": {
+      "additionalProperties": false,
+      "properties": {
+        "guide": {
+          "items": {
+            "$ref": "#/$defs/DuplexPositionMapRow"
+          },
+          "title": "Guide",
+          "type": "array"
+        },
+        "target": {
+          "items": {
+            "$ref": "#/$defs/DuplexPositionMapRow"
+          },
+          "title": "Target",
+          "type": "array"
+        }
+      },
+      "required": [
+        "guide",
+        "target"
+      ],
+      "title": "DuplexPositionMappings",
+      "type": "object"
+    },
+    "DuplexScoringProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "profile_id": {
+          "const": "guide_target_global",
+          "title": "Profile Id",
+          "type": "string"
+        },
+        "profile_version": {
+          "const": "1.0.0",
+          "title": "Profile Version",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Parameters",
+          "type": "object"
+        },
+        "gap_formula": {
+          "const": "gap_open + (k - 1) * gap_extend",
+          "title": "Gap Formula",
+          "type": "string"
+        },
+        "terminal_policy": {
+          "const": "global_affine_penalty_no_free_ends",
+          "title": "Terminal Policy",
+          "type": "string"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "profile_id",
+        "profile_version",
+        "parameters",
+        "gap_formula",
+        "terminal_policy",
+        "note"
+      ],
+      "title": "DuplexScoringProfile",
+      "type": "object"
+    },
+    "DuplexTargetIntervalSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "title": "End",
+          "type": "integer"
+        },
+        "coordinate_system": {
+          "const": "target_ts_5_to_3_1_based_inclusive",
+          "title": "Coordinate System",
+          "type": "string"
+        },
+        "status": {
+          "const": "explicit_user_declared",
+          "title": "Status",
+          "type": "string"
+        },
+        "length": {
+          "title": "Length",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "coordinate_system",
+        "status",
+        "length"
+      ],
+      "title": "DuplexTargetIntervalSummary",
+      "type": "object"
+    },
+    "DuplexTargetSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "sequence_raw": {
+          "title": "Sequence Raw",
+          "type": "string"
+        },
+        "sequence_normalized": {
+          "title": "Sequence Normalized",
+          "type": "string"
+        },
+        "molecule_type": {
+          "const": "DNA",
+          "title": "Molecule Type",
+          "type": "string"
+        },
+        "source": {
+          "const": "user_supplied",
+          "title": "Source",
+          "type": "string"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Reference"
+        },
+        "source_completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ],
+          "title": "Source Completeness",
+          "type": "string"
+        },
+        "completeness_basis": {
+          "const": "user_declared",
+          "title": "Completeness Basis",
+          "type": "string"
+        },
+        "source_sequence_status": {
+          "const": "not_assessed",
+          "title": "Source Sequence Status",
+          "type": "string"
+        },
+        "orientation": {
+          "const": "5_to_3",
+          "title": "Orientation",
+          "type": "string"
+        },
+        "orientation_evidence": {
+          "const": "user_declared",
+          "title": "Orientation Evidence",
+          "type": "string"
+        },
+        "strand_role": {
+          "const": "TS",
+          "title": "Strand Role",
+          "type": "string"
+        },
+        "interval": {
+          "$ref": "#/$defs/DuplexTargetIntervalSummary"
+        }
+      },
+      "required": [
+        "sequence_raw",
+        "sequence_normalized",
+        "molecule_type",
+        "source",
+        "source_reference",
+        "source_completeness",
+        "completeness_basis",
+        "source_sequence_status",
+        "orientation",
+        "orientation_evidence",
+        "strand_role",
+        "interval"
+      ],
+      "title": "DuplexTargetSummary",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "duplex_schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Duplex Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "analysis_id": {
+      "title": "Analysis Id",
+      "type": "string"
+    },
+    "algorithm_version": {
+      "title": "Algorithm Version",
+      "type": "string"
+    },
+    "scoring_profile": {
+      "$ref": "#/$defs/DuplexScoringProfile"
+    },
+    "guide": {
+      "$ref": "#/$defs/DuplexGuideSummary"
+    },
+    "target": {
+      "$ref": "#/$defs/DuplexTargetSummary"
+    },
+    "analysis_evidence_source": {
+      "const": "user_supplied",
+      "title": "Analysis Evidence Source",
+      "type": "string"
+    },
+    "analysis_conclusion_scope": {
+      "title": "Analysis Conclusion Scope",
+      "type": "string"
+    },
+    "pam_annotation": {
+      "$ref": "#/$defs/DuplexPamAnnotation"
+    },
+    "alignment_consumption_status": {
+      "const": "all_interval_positions_consumed",
+      "title": "Alignment Consumption Status",
+      "type": "string"
+    },
+    "optimal_candidate_count": {
+      "title": "Optimal Candidate Count",
+      "type": "integer"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/DuplexCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "request_id",
+    "analysis_id",
+    "algorithm_version",
+    "scoring_profile",
+    "guide",
+    "target",
+    "analysis_evidence_source",
+    "analysis_conclusion_scope",
+    "pam_annotation",
+    "alignment_consumption_status",
+    "optimal_candidate_count",
+    "candidates",
+    "warnings"
+  ],
+  "title": "GuideTargetDuplexResponse",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

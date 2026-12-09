@@ -1,0 +1,318 @@
+{
+  "$defs": {
+    "DuplexSequenceInput": {
+      "additionalProperties": false,
+      "properties": {
+        "sequence_raw": {
+          "maxLength": 5000,
+          "minLength": 1,
+          "title": "Sequence Raw",
+          "type": "string"
+        },
+        "molecule_type": {
+          "enum": [
+            "RNA",
+            "DNA"
+          ],
+          "title": "Molecule Type",
+          "type": "string"
+        },
+        "orientation": {
+          "const": "5_to_3",
+          "title": "Orientation",
+          "type": "string"
+        },
+        "source": {
+          "const": "user_supplied",
+          "title": "Source",
+          "type": "string"
+        },
+        "completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ],
+          "title": "Completeness",
+          "type": "string"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        }
+      },
+      "required": [
+        "sequence_raw",
+        "molecule_type",
+        "orientation",
+        "source",
+        "completeness"
+      ],
+      "title": "DuplexSequenceInput",
+      "type": "object"
+    },
+    "DuplexTargetInput": {
+      "additionalProperties": false,
+      "properties": {
+        "sequence_raw": {
+          "maxLength": 5000,
+          "minLength": 1,
+          "title": "Sequence Raw",
+          "type": "string"
+        },
+        "molecule_type": {
+          "const": "DNA",
+          "title": "Molecule Type",
+          "type": "string"
+        },
+        "orientation": {
+          "const": "5_to_3",
+          "title": "Orientation",
+          "type": "string"
+        },
+        "source": {
+          "const": "user_supplied",
+          "title": "Source",
+          "type": "string"
+        },
+        "completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ],
+          "title": "Completeness",
+          "type": "string"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        },
+        "strand_role": {
+          "const": "TS",
+          "title": "Strand Role",
+          "type": "string"
+        },
+        "interval": {
+          "$ref": "#/$defs/DuplexTargetInterval"
+        }
+      },
+      "required": [
+        "sequence_raw",
+        "molecule_type",
+        "orientation",
+        "source",
+        "completeness",
+        "strand_role",
+        "interval"
+      ],
+      "title": "DuplexTargetInput",
+      "type": "object"
+    },
+    "DuplexTargetInterval": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 1,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 1,
+          "title": "End",
+          "type": "integer"
+        },
+        "coordinate_system": {
+          "const": "target_ts_5_to_3_1_based_inclusive",
+          "title": "Coordinate System",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "coordinate_system"
+      ],
+      "title": "DuplexTargetInterval",
+      "type": "object"
+    },
+    "GuideTargetDuplexRequest": {
+      "additionalProperties": false,
+      "description": "Independent pure-sequence duplex contract; does not alter mapping v1.1/v1.2.",
+      "properties": {
+        "duplex_schema_version": {
+          "const": "1.0",
+          "title": "Duplex Schema Version",
+          "type": "string"
+        },
+        "request_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "guide": {
+          "$ref": "#/$defs/DuplexSequenceInput"
+        },
+        "target": {
+          "$ref": "#/$defs/DuplexTargetInput"
+        },
+        "scoring_profile_id": {
+          "const": "guide_target_global",
+          "default": "guide_target_global",
+          "title": "Scoring Profile Id",
+          "type": "string"
+        },
+        "scoring_profile_version": {
+          "const": "1.0.0",
+          "default": "1.0.0",
+          "title": "Scoring Profile Version",
+          "type": "string"
+        },
+        "max_optimal_tracebacks": {
+          "const": 10000,
+          "default": 10000,
+          "title": "Max Optimal Tracebacks",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "duplex_schema_version",
+        "request_id",
+        "guide",
+        "target"
+      ],
+      "title": "GuideTargetDuplexRequest",
+      "type": "object"
+    },
+    "ProjectionSideMappingRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "enum": [
+            "experimental_oligo",
+            "pdb_deposited",
+            "user_supplied"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "label_asym_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label Asym Id"
+        },
+        "oligo_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Oligo Id"
+        },
+        "alignment_method": {
+          "default": "semi_global",
+          "enum": [
+            "exact",
+            "global",
+            "semi_global"
+          ],
+          "title": "Alignment Method",
+          "type": "string"
+        },
+        "allow_reverse_complement": {
+          "default": true,
+          "title": "Allow Reverse Complement",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "source",
+        "pdb_id"
+      ],
+      "title": "ProjectionSideMappingRequest",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "projection_schema_version": {
+      "const": "1.0",
+      "title": "Projection Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Request Id",
+      "type": "string"
+    },
+    "duplex_request_snapshot": {
+      "$ref": "#/$defs/GuideTargetDuplexRequest"
+    },
+    "expected_analysis_id": {
+      "title": "Expected Analysis Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "guide_mapping": {
+      "$ref": "#/$defs/ProjectionSideMappingRequest"
+    },
+    "target_mapping": {
+      "$ref": "#/$defs/ProjectionSideMappingRequest"
+    },
+    "preview_partial": {
+      "default": false,
+      "title": "Preview Partial",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "projection_schema_version",
+    "request_id",
+    "duplex_request_snapshot",
+    "expected_analysis_id",
+    "candidate_id",
+    "guide_mapping",
+    "target_mapping"
+  ],
+  "title": "GuideTargetProjectionRequest",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

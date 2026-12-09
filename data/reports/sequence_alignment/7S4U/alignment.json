@@ -1,0 +1,700 @@
+{
+  "pdb_id": "7S4U",
+  "sequence_direction": "All deposited polymer sequences use 5'→3' label_seq_id order",
+  "guide_label_asym_id": "B",
+  "guide_label_auth_asym_id": "B",
+  "guide_sequence_first_20_registered_positions": "ACGCAUAAAGAUGAGACGCG",
+  "guide_spacer_boundary": "first 20 nt used as candidate spacer for this coordinate audit; guide construct boundary should be confirmed against the original oligo table before downstream mapping",
+  "target_chains": [
+    {
+      "label_asym_id": "C",
+      "auth_asym_id": "C",
+      "sequence": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+      "coordinate_sequence": "----CGTTTGTACTCCAGCGTCTCATCTAATTGCGT"
+    }
+  ],
+  "guide_reverse_complement_5to3": "CGCGTCTCATCTTTATGCGT",
+  "target_full_sequence_for_logical_comparison": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+  "best_20nt_sequence_windows_by_hamming_distance": [
+    {
+      "target_5to3_start_1based_in_comparison_string": 17,
+      "target_window_5to3": "AGCGTCTCATCTAATTGCGT",
+      "target_reverse_complement_5to3_rna_alphabet": "ACGCAAUUAGAUGAGACGCU",
+      "guide_positions_with_sequence_mismatch": [
+        6,
+        7,
+        8,
+        20
+      ],
+      "mismatch_count": 4
+    },
+    {
+      "target_5to3_start_1based_in_comparison_string": 2,
+      "target_window_5to3": "TGACGTTTGTACTCCAGCGT",
+      "target_reverse_complement_5to3_rna_alphabet": "ACGCUGGAGUACAAACGUCA",
+      "guide_positions_with_sequence_mismatch": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        20
+      ],
+      "mismatch_count": 12
+    },
+    {
+      "target_5to3_start_1based_in_comparison_string": 15,
+      "target_window_5to3": "CCAGCGTCTCATCTAATTGC",
+      "target_reverse_complement_5to3_rna_alphabet": "GCAAUUAGAUGAGACGCUGG",
+      "guide_positions_with_sequence_mismatch": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        10,
+        11,
+        12,
+        15,
+        16,
+        18,
+        19
+      ],
+      "mismatch_count": 12
+    }
+  ],
+  "exact_full_length_sequence_equality": null,
+  "interpretation": "Mismatch constructs are not expected to be globally identical; coordinate contacts locate the hybrid and preserve mismatch geometry.",
+  "guide_target_base_contacts_within_4_2A": [
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 1,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 35,
+      "minimum_base_heavy_atom_distance_angstrom": 3.028,
+      "atom_pair": "C6–O6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 1,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 36,
+      "minimum_base_heavy_atom_distance_angstrom": 3.07,
+      "atom_pair": "N1–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 2,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 35,
+      "minimum_base_heavy_atom_distance_angstrom": 2.859,
+      "atom_pair": "N4–O6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 3,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 33,
+      "minimum_base_heavy_atom_distance_angstrom": 4.085,
+      "atom_pair": "O6–O6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 3,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 34,
+      "minimum_base_heavy_atom_distance_angstrom": 2.607,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 3,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 35,
+      "minimum_base_heavy_atom_distance_angstrom": 3.028,
+      "atom_pair": "N2–C4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 4,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 32,
+      "minimum_base_heavy_atom_distance_angstrom": 3.944,
+      "atom_pair": "N4–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 4,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 33,
+      "minimum_base_heavy_atom_distance_angstrom": 2.699,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 5,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 31,
+      "minimum_base_heavy_atom_distance_angstrom": 3.956,
+      "atom_pair": "N6–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 5,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 32,
+      "minimum_base_heavy_atom_distance_angstrom": 2.853,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 5,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 33,
+      "minimum_base_heavy_atom_distance_angstrom": 3.123,
+      "atom_pair": "C2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 30,
+      "minimum_base_heavy_atom_distance_angstrom": 3.674,
+      "atom_pair": "O4–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 31,
+      "minimum_base_heavy_atom_distance_angstrom": 3.19,
+      "atom_pair": "N3–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 32,
+      "minimum_base_heavy_atom_distance_angstrom": 3.237,
+      "atom_pair": "O2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 7,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 30,
+      "minimum_base_heavy_atom_distance_angstrom": 3.211,
+      "atom_pair": "C2–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 7,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 31,
+      "minimum_base_heavy_atom_distance_angstrom": 3.153,
+      "atom_pair": "C2–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 8,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 29,
+      "minimum_base_heavy_atom_distance_angstrom": 3.061,
+      "atom_pair": "C2–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 8,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 30,
+      "minimum_base_heavy_atom_distance_angstrom": 3.14,
+      "atom_pair": "C2–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 9,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 28,
+      "minimum_base_heavy_atom_distance_angstrom": 2.892,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 9,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 29,
+      "minimum_base_heavy_atom_distance_angstrom": 3.147,
+      "atom_pair": "N1–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 10,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 27,
+      "minimum_base_heavy_atom_distance_angstrom": 2.859,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 10,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 28,
+      "minimum_base_heavy_atom_distance_angstrom": 3.605,
+      "atom_pair": "O6–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 11,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 26,
+      "minimum_base_heavy_atom_distance_angstrom": 2.889,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 11,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 27,
+      "minimum_base_heavy_atom_distance_angstrom": 3.556,
+      "atom_pair": "N6–N4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 12,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 25,
+      "minimum_base_heavy_atom_distance_angstrom": 2.885,
+      "atom_pair": "N3–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 13,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 24,
+      "minimum_base_heavy_atom_distance_angstrom": 2.86,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 13,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 25,
+      "minimum_base_heavy_atom_distance_angstrom": 3.364,
+      "atom_pair": "O6–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 14,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 23,
+      "minimum_base_heavy_atom_distance_angstrom": 2.925,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 14,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 24,
+      "minimum_base_heavy_atom_distance_angstrom": 3.521,
+      "atom_pair": "N6–N4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 15,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 22,
+      "minimum_base_heavy_atom_distance_angstrom": 2.902,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 15,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 23,
+      "minimum_base_heavy_atom_distance_angstrom": 3.383,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 16,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 21,
+      "minimum_base_heavy_atom_distance_angstrom": 3.85,
+      "atom_pair": "N6–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 16,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 22,
+      "minimum_base_heavy_atom_distance_angstrom": 2.936,
+      "atom_pair": "N1–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 17,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 20,
+      "minimum_base_heavy_atom_distance_angstrom": 2.942,
+      "atom_pair": "N3–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 17,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 21,
+      "minimum_base_heavy_atom_distance_angstrom": 3.04,
+      "atom_pair": "N4–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 18,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 19,
+      "minimum_base_heavy_atom_distance_angstrom": 2.819,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 18,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 20,
+      "minimum_base_heavy_atom_distance_angstrom": 2.96,
+      "atom_pair": "N2–C4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 19,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 18,
+      "minimum_base_heavy_atom_distance_angstrom": 2.836,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 19,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 19,
+      "minimum_base_heavy_atom_distance_angstrom": 3.935,
+      "atom_pair": "O2–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "B",
+      "chain_a_label_seq_id": 20,
+      "chain_b_label_asym_id": "C",
+      "chain_b_label_seq_id": 18,
+      "minimum_base_heavy_atom_distance_angstrom": 3.057,
+      "atom_pair": "C2–O6",
+      "contact_threshold_angstrom": 4.2
+    }
+  ],
+  "target_nontarget_base_contacts_within_4_2A": [
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 5,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 13,
+      "minimum_base_heavy_atom_distance_angstrom": 2.718,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 11,
+      "minimum_base_heavy_atom_distance_angstrom": 3.968,
+      "atom_pair": "O6–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 12,
+      "minimum_base_heavy_atom_distance_angstrom": 2.71,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 6,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 13,
+      "minimum_base_heavy_atom_distance_angstrom": 3.101,
+      "atom_pair": "N1–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 7,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 10,
+      "minimum_base_heavy_atom_distance_angstrom": 3.941,
+      "atom_pair": "O4–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 7,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 11,
+      "minimum_base_heavy_atom_distance_angstrom": 2.846,
+      "atom_pair": "N3–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 7,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 12,
+      "minimum_base_heavy_atom_distance_angstrom": 3.84,
+      "atom_pair": "O2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 8,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 9,
+      "minimum_base_heavy_atom_distance_angstrom": 3.953,
+      "atom_pair": "O4–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 8,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 10,
+      "minimum_base_heavy_atom_distance_angstrom": 2.842,
+      "atom_pair": "N3–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 8,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 11,
+      "minimum_base_heavy_atom_distance_angstrom": 3.7,
+      "atom_pair": "O2–C2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 9,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 8,
+      "minimum_base_heavy_atom_distance_angstrom": 3.941,
+      "atom_pair": "O4–N4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 9,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 9,
+      "minimum_base_heavy_atom_distance_angstrom": 2.836,
+      "atom_pair": "N3–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 9,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 10,
+      "minimum_base_heavy_atom_distance_angstrom": 3.483,
+      "atom_pair": "O2–C2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 10,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 8,
+      "minimum_base_heavy_atom_distance_angstrom": 2.838,
+      "atom_pair": "N2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 10,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 9,
+      "minimum_base_heavy_atom_distance_angstrom": 3.216,
+      "atom_pair": "N2–N3",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 11,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 7,
+      "minimum_base_heavy_atom_distance_angstrom": 3.493,
+      "atom_pair": "O4–N6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 11,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 8,
+      "minimum_base_heavy_atom_distance_angstrom": 4.169,
+      "atom_pair": "N3–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 12,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 6,
+      "minimum_base_heavy_atom_distance_angstrom": 3.975,
+      "atom_pair": "N6–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 12,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 7,
+      "minimum_base_heavy_atom_distance_angstrom": 3.016,
+      "atom_pair": "N1–C2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 13,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 6,
+      "minimum_base_heavy_atom_distance_angstrom": 3.127,
+      "atom_pair": "N4–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 14,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 5,
+      "minimum_base_heavy_atom_distance_angstrom": 2.719,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 14,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 6,
+      "minimum_base_heavy_atom_distance_angstrom": 4.163,
+      "atom_pair": "O2–O2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 15,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 3,
+      "minimum_base_heavy_atom_distance_angstrom": 4.17,
+      "atom_pair": "N4–O6",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 15,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 4,
+      "minimum_base_heavy_atom_distance_angstrom": 3.927,
+      "atom_pair": "N3–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 15,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 5,
+      "minimum_base_heavy_atom_distance_angstrom": 3.798,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 16,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 2,
+      "minimum_base_heavy_atom_distance_angstrom": 3.642,
+      "atom_pair": "N4–N1",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 16,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 3,
+      "minimum_base_heavy_atom_distance_angstrom": 2.781,
+      "atom_pair": "O2–N2",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 17,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 1,
+      "minimum_base_heavy_atom_distance_angstrom": 2.965,
+      "atom_pair": "N1–O4",
+      "contact_threshold_angstrom": 4.2
+    },
+    {
+      "chain_a_label_asym_id": "C",
+      "chain_a_label_seq_id": 17,
+      "chain_b_label_asym_id": "D",
+      "chain_b_label_seq_id": 2,
+      "minimum_base_heavy_atom_distance_angstrom": 2.99,
+      "atom_pair": "N1–N2",
+      "contact_threshold_angstrom": 4.2
+    }
+  ],
+  "warning": "Nearest base-heavy-atom contacts are geometric evidence only; they are not an automatic canonical-pair classifier. N positions remain N. No user input positions or PDB-residue mapping produced."
+}

@@ -1,0 +1,701 @@
+{
+  "$defs": {
+    "AlignmentColumn": {
+      "additionalProperties": true,
+      "properties": {
+        "input_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Input Position"
+        },
+        "reference_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Position"
+        },
+        "alignment_column": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Alignment Column"
+        },
+        "operation": {
+          "title": "Operation",
+          "type": "string"
+        },
+        "input_symbol": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Input Symbol"
+        },
+        "reference_symbol": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Symbol"
+        },
+        "base_relation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Base Relation"
+        }
+      },
+      "required": [
+        "operation"
+      ],
+      "title": "AlignmentColumn",
+      "type": "object"
+    },
+    "MappingCandidateV11": {
+      "additionalProperties": true,
+      "description": "Additive v1.1 candidate fields for safe default selection/preview policy.",
+      "properties": {
+        "mapping_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mapping Id"
+        },
+        "mapping_status": {
+          "default": "unresolved",
+          "title": "Mapping Status",
+          "type": "string"
+        },
+        "reference": {
+          "additionalProperties": true,
+          "title": "Reference",
+          "type": "object"
+        },
+        "positions": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Positions",
+          "type": "array"
+        },
+        "viewer_selection_policy": {
+          "default": "not_selectable",
+          "enum": [
+            "automatic_exact_unique",
+            "user_choice_required",
+            "not_selectable"
+          ],
+          "title": "Viewer Selection Policy",
+          "type": "string"
+        },
+        "preview_residue_identities": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Preview Residue Identities",
+          "type": "array"
+        },
+        "viewer_selections": {
+          "items": {
+            "$ref": "#/$defs/MolstarSelection"
+          },
+          "title": "Viewer Selections",
+          "type": "array"
+        },
+        "highlight_ranges": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Highlight Ranges",
+          "type": "array"
+        }
+      },
+      "title": "MappingCandidateV11",
+      "type": "object"
+    },
+    "MolstarSelection": {
+      "additionalProperties": true,
+      "properties": {
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "model_index": {
+          "title": "Model Index",
+          "type": "integer"
+        },
+        "label_asym_id": {
+          "title": "Label Asym Id",
+          "type": "string"
+        },
+        "label_seq_id": {
+          "title": "Label Seq Id",
+          "type": "string"
+        },
+        "auth_asym_id": {
+          "title": "Auth Asym Id",
+          "type": "string"
+        },
+        "auth_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Auth Seq Id"
+        },
+        "coordinate_status": {
+          "enum": [
+            "observed",
+            "unobserved",
+            "not_assessed"
+          ],
+          "title": "Coordinate Status",
+          "type": "string"
+        },
+        "coordinate_presence": {
+          "title": "Coordinate Presence",
+          "type": "boolean"
+        },
+        "component_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Component Id"
+        },
+        "component_kind": {
+          "anyOf": [
+            {
+              "enum": [
+                "standard_nucleotide",
+                "special_component"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Component Kind"
+        }
+      },
+      "required": [
+        "pdb_id",
+        "model_id",
+        "model_index",
+        "label_asym_id",
+        "label_seq_id",
+        "auth_asym_id",
+        "coordinate_status",
+        "coordinate_presence"
+      ],
+      "title": "MolstarSelection",
+      "type": "object"
+    },
+    "PhysicalResidueIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "label_asym_id": {
+          "title": "Label Asym Id",
+          "type": "string"
+        },
+        "label_seq_id": {
+          "title": "Label Seq Id",
+          "type": "string"
+        },
+        "auth_asym_id": {
+          "title": "Auth Asym Id",
+          "type": "string"
+        },
+        "auth_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Auth Seq Id"
+        }
+      },
+      "required": [
+        "pdb_id",
+        "model_id",
+        "label_asym_id",
+        "label_seq_id",
+        "auth_asym_id"
+      ],
+      "title": "PhysicalResidueIdentity",
+      "type": "object"
+    },
+    "PositionMapping": {
+      "additionalProperties": true,
+      "properties": {
+        "input_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Input Position"
+        },
+        "alignment_column": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Alignment Column"
+        },
+        "reference_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Position"
+        },
+        "label_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label Seq Id"
+        },
+        "auth_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Auth Seq Id"
+        },
+        "mapping_status": {
+          "title": "Mapping Status",
+          "type": "string"
+        },
+        "coordinate_status": {
+          "title": "Coordinate Status",
+          "type": "string"
+        },
+        "mapping_orientation": {
+          "title": "Mapping Orientation",
+          "type": "string"
+        },
+        "mapping_method": {
+          "title": "Mapping Method",
+          "type": "string"
+        },
+        "mapping_block_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mapping Block Id"
+        },
+        "source_reference": {
+          "default": null,
+          "title": "Source Reference"
+        },
+        "physical_residue_identity": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Physical Residue Identity"
+        }
+      },
+      "required": [
+        "mapping_status",
+        "coordinate_status",
+        "mapping_orientation",
+        "mapping_method"
+      ],
+      "title": "PositionMapping",
+      "type": "object"
+    },
+    "SourceReference": {
+      "additionalProperties": true,
+      "properties": {
+        "source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Id"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "source_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Type"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "oligo_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Oligo Id"
+        },
+        "label_asym_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label Asym Id"
+        }
+      },
+      "title": "SourceReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "description": "Stable envelope; legacy mapper fields remain during frontend migration.",
+  "properties": {
+    "schema_version": {
+      "const": "1.1",
+      "default": "1.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "sequence_raw": {
+      "title": "Sequence Raw",
+      "type": "string"
+    },
+    "normalized_sequence": {
+      "title": "Normalized Sequence",
+      "type": "string"
+    },
+    "molecule_type": {
+      "enum": [
+        "DNA",
+        "RNA"
+      ],
+      "title": "Molecule Type",
+      "type": "string"
+    },
+    "input_orientation": {
+      "enum": [
+        "5_to_3",
+        "3_to_5",
+        "unknown"
+      ],
+      "title": "Input Orientation",
+      "type": "string"
+    },
+    "normalized_orientation": {
+      "enum": [
+        "5_to_3",
+        "unknown"
+      ],
+      "title": "Normalized Orientation",
+      "type": "string"
+    },
+    "normalization_steps": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Normalization Steps",
+      "type": "array"
+    },
+    "sequence_source": {
+      "enum": [
+        "custom",
+        "experimental_oligo",
+        "pdb_polymer"
+      ],
+      "title": "Sequence Source",
+      "type": "string"
+    },
+    "source_reference": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/SourceReference"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "provenance": {
+      "additionalProperties": true,
+      "title": "Provenance",
+      "type": "object"
+    },
+    "alignment_parameters": {
+      "additionalProperties": true,
+      "title": "Alignment Parameters",
+      "type": "object"
+    },
+    "alignment_candidates": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Alignment Candidates",
+      "type": "array"
+    },
+    "alignment_columns": {
+      "items": {
+        "$ref": "#/$defs/AlignmentColumn"
+      },
+      "title": "Alignment Columns",
+      "type": "array"
+    },
+    "position_mappings": {
+      "items": {
+        "$ref": "#/$defs/PositionMapping"
+      },
+      "title": "Position Mappings",
+      "type": "array"
+    },
+    "mapping_status": {
+      "title": "Mapping Status",
+      "type": "string"
+    },
+    "viewer_selection_policy": {
+      "default": "not_selectable",
+      "enum": [
+        "automatic_exact_unique",
+        "user_choice_required",
+        "not_selectable"
+      ],
+      "title": "Viewer Selection Policy",
+      "type": "string"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/MappingCandidateV11"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "coordinate_status": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Coordinate Status",
+      "type": "object"
+    },
+    "physical_residue_identity": {
+      "items": {
+        "$ref": "#/$defs/PhysicalResidueIdentity"
+      },
+      "title": "Physical Residue Identity",
+      "type": "array"
+    },
+    "molstar_selections": {
+      "items": {
+        "$ref": "#/$defs/MolstarSelection"
+      },
+      "title": "Molstar Selections",
+      "type": "array"
+    },
+    "highlight_ranges": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Highlight Ranges",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "unresolved": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Unresolved",
+      "type": "array"
+    },
+    "confidence_factors": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Confidence Factors",
+      "type": "array"
+    }
+  },
+  "required": [
+    "request_id",
+    "sequence_raw",
+    "normalized_sequence",
+    "molecule_type",
+    "input_orientation",
+    "normalized_orientation",
+    "sequence_source",
+    "mapping_status"
+  ],
+  "title": "AnalysisResponse",
+  "type": "object"
+}

@@ -1,0 +1,43 @@
+{
+  "demo_id": "rna-hairpin-1jwc-v1",
+  "entry_id": "1JWC",
+  "entry_title": "NMR solution structure of the RNA hairpin binding site for the histone stem-loop binding protein",
+  "source": {
+    "archive": "RCSB Protein Data Bank",
+    "structure_url": "https://www.rcsb.org/structure/1JWC",
+    "coordinate_url": "https://files.rcsb.org/download/1JWC.cif",
+    "pdb_doi": "10.2210/pdb1JWC/pdb",
+    "paper": "DeJong ES, Marzluff WF, Nikonowicz EP. NMR structure and dynamics of the RNA-binding site for the histone mRNA stem-loop binding protein. RNA. 2002;8:83-96.",
+    "paper_doi": "10.1017/s1355838202013869",
+    "pubmed": "11871662"
+  },
+  "structure_kind": "experimental_structure",
+  "experimental_method": "SOLUTION NMR",
+  "resolution_angstrom": null,
+  "entity_id": "1",
+  "label_asym_id": "A",
+  "auth_asym_id": "A",
+  "polymer_type": "RNA",
+  "entity_sequence_5_to_3": "GGCCAAAGGCCCUUUUCAGGGCCACCCA",
+  "entity_sequence_length": 28,
+  "coordinate_observation": {
+    "model_count": 1,
+    "observed_residue_count": 16,
+    "observed_label_seq_id_range": [8, 23],
+    "observed_auth_seq_id_range": [1, 16],
+    "unobserved_label_seq_id_ranges": [[1, 7], [24, 28]],
+    "heavy_atom_count": 334,
+    "all_atom_count": 506,
+    "alternate_locations": false
+  },
+  "observed_core_sequence_by_label_8_to_23": "GGCCCUUUUCAGGGCC",
+  "published_motif": "The paper describes a 16-nt stem-loop motif with a conserved 6-bp stem and a UUUC tetraloop; this demo only displays deposited coordinates for label_seq_id 8-23.",
+  "source_sequence_note": "The RCSB entity sequence is 28 nt; the paper describes a 26-nt RNA sequence. The discrepancy is preserved and is not reconciled by this demo.",
+  "rendering_note": "Mol* view displays the single deposited NMR model. Positions 1-7 and 24-28 are part of the deposited polymer sequence but have no atom coordinates and are not rendered as observed residues.",
+  "scientific_scope": "Standalone structure-browser demo only. This is an experimental RNA structure from a non-Cas9 system, not a Cas9 experiment, user sample, verified Cas9 mapping, duplex result, or projection result.",
+  "file": "rna-hairpin-1jwc.cif",
+  "sha256": "747ED135D1EB1D5CC05A15EE8AA88C407A71AE293A3D2B549E77F32CD33A06C5",
+  "format": "PDBx/mmCIF",
+  "offline_local_copy": "frontend/public/demo/rna-hairpin-1jwc.cif"
+}
+

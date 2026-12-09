@@ -1,0 +1,55 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "projection_schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Projection Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Request Id"
+    },
+    "error_code": {
+      "enum": [
+        "invalid_input",
+        "unsupported_version",
+        "unsupported_parameter",
+        "structure_not_found",
+        "chain_not_found",
+        "no_sequence_match",
+        "ambiguous",
+        "candidate_limit_exceeded",
+        "data_integrity_error",
+        "internal_error"
+      ],
+      "title": "Error Code",
+      "type": "string"
+    },
+    "message_zh": {
+      "title": "Message Zh",
+      "type": "string"
+    },
+    "details": {
+      "additionalProperties": true,
+      "title": "Details",
+      "type": "object"
+    }
+  },
+  "required": [
+    "error_code",
+    "message_zh"
+  ],
+  "title": "ProjectionError",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

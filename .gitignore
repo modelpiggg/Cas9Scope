@@ -1,0 +1,48 @@
+# Python environments, bytecode and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node, Vite and generated frontend output
+**/node_modules/
+**/dist/
+**/.vite/
+coverage/
+frontend/tsconfig.tsbuildinfo
+
+# Playwright generated reports and runtime artifacts
+**/playwright-report/
+**/test-results/
+**/.playwright-artifacts-*/
+artifacts/**/*.trace
+artifacts/**/*.network
+artifacts/**/*.zip
+artifacts/**/*.dat
+artifacts/**/*.webm
+artifacts/**/*.jpeg
+artifacts/**/*.jsonl
+artifacts/**/*.log
+# Local browser profiles contain machine-specific and potentially personal state.
+artifacts/**/edge-direct-profile/
+# Per-run Playwright state and parent-workspace snapshots are not release artifacts.
+artifacts/**/.last-run.json
+artifacts/**/parent-*.txt
+artifacts/**/project-files-before.txt
+
+# Local secrets and environment files; keep templates trackable
+.env
+.env.*
+!.env.example
+!.env.template
+*.log
+*.log.*
+
+# Operating system noise
+.DS_Store
+Thumbs.db
+desktop.ini

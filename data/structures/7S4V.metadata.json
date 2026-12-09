@@ -1,0 +1,36 @@
+{
+  "pdb_id": "7S4V",
+  "title": "Cas9 bound to 12-14MM DNA, 60 min time-point, kinked conformation",
+  "source": "RCSB Protein Data Bank",
+  "source_url": "https://www.rcsb.org/structure/7S4V",
+  "download_source": "https://files.rcsb.org/download/7s4v.cif.gz",
+  "download_status": "success",
+  "retrieved_at_utc": "2026-12-01T12:12:59.522459+00:00",
+  "mmcif_file": "7S4V.cif",
+  "mmcif_size_bytes": 1363526,
+  "mmcif_sha256": "526cdb5dfe89be364d365aa9ecacd0871341df1720f9fb73ae5005b33df4347a",
+  "gzip_original": {
+    "file": "7S4V.cif.gz",
+    "size_bytes": 293859,
+    "sha256": "c1dcd3301689a08a8f42c0f41648612ae3cca1f9cbbe0ff0c62b3dd8d6899c61",
+    "download_url": "https://files.rcsb.org/download/7s4v.cif.gz"
+  },
+  "experimental_methods": [
+    "ELECTRON MICROSCOPY"
+  ],
+  "reported_resolution_values_angstrom": [
+    "3.28"
+  ],
+  "model_numbers": [
+    "1"
+  ],
+  "model_count": 1,
+  "polymer_entity_count": 4,
+  "polymer_chain_count": 4,
+  "parser_notes": [
+    "链标识以 label_asym_id 为主，并保留作者链候选值。",
+    "坐标覆盖依据 _atom_site 中实际出现的 label_asym_id + label_seq_id 统计。",
+    "聚合物序列来自 _entity_poly；残基编号映射来自 _pdbx_poly_seq_scheme。",
+    "本报告不推断 TS/NTS，不推断输入序列与结构链的对应关系。"
+  ]
+}

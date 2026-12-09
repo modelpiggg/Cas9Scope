@@ -1,0 +1,896 @@
+{
+  "$defs": {
+    "ProjectionAlignmentColumn": {
+      "additionalProperties": false,
+      "properties": {
+        "alignment_column": {
+          "title": "Alignment Column",
+          "type": "integer"
+        },
+        "operation": {
+          "enum": [
+            "paired_column",
+            "guide_only_gap",
+            "target_only_gap"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "pair_relation": {
+          "enum": [
+            "wc_compatible",
+            "definite_mismatch",
+            "ambiguous_pair",
+            "no_canonical_pair_possible",
+            "unpaired"
+          ],
+          "title": "Pair Relation",
+          "type": "string"
+        },
+        "base_certainty": {
+          "enum": [
+            "definite",
+            "ambiguous",
+            "not_applicable"
+          ],
+          "title": "Base Certainty",
+          "type": "string"
+        },
+        "guide_projection_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Guide Projection Ref"
+        },
+        "target_projection_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Target Projection Ref"
+        },
+        "guide_physical_residue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProjectionPhysicalResidue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_physical_residue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProjectionPhysicalResidue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reference_sequence_concordance": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Reference Sequence Concordance",
+          "type": "object"
+        },
+        "selection_availability": {
+          "additionalProperties": {
+            "type": "boolean"
+          },
+          "title": "Selection Availability",
+          "type": "object"
+        },
+        "molstar_selections": {
+          "items": {
+            "$ref": "#/$defs/ProjectionMolstarSelection"
+          },
+          "title": "Molstar Selections",
+          "type": "array"
+        },
+        "structural_claim_scope": {
+          "const": "sequence_reference_position_projection_only",
+          "title": "Structural Claim Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "alignment_column",
+        "operation",
+        "pair_relation",
+        "base_certainty",
+        "guide_projection_ref",
+        "target_projection_ref",
+        "guide_physical_residue",
+        "target_physical_residue",
+        "reference_sequence_concordance",
+        "selection_availability",
+        "molstar_selections",
+        "structural_claim_scope"
+      ],
+      "title": "ProjectionAlignmentColumn",
+      "type": "object"
+    },
+    "ProjectionCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "projection_candidate_id": {
+          "title": "Projection Candidate Id",
+          "type": "string"
+        },
+        "guide_mapping_candidate_id": {
+          "title": "Guide Mapping Candidate Id",
+          "type": "string"
+        },
+        "target_mapping_candidate_id": {
+          "title": "Target Mapping Candidate Id",
+          "type": "string"
+        },
+        "projection_status": {
+          "enum": [
+            "projected_unique",
+            "projected_unique_no_coordinate",
+            "projected_partial",
+            "ambiguous",
+            "unresolved",
+            "unsupported"
+          ],
+          "title": "Projection Status",
+          "type": "string"
+        },
+        "selection_status": {
+          "enum": [
+            "available",
+            "partial_available",
+            "no_coordinate",
+            "blocked_ambiguous",
+            "blocked_unresolved",
+            "user_preview_only",
+            "not_requested"
+          ],
+          "title": "Selection Status",
+          "type": "string"
+        },
+        "physical_topology": {
+          "enum": [
+            "single_physical_chain",
+            "multiple_physical_chain_blocks",
+            "not_assessed"
+          ],
+          "title": "Physical Topology",
+          "type": "string"
+        },
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "guide_position_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Guide Position Refs",
+          "type": "array"
+        },
+        "target_position_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Position Refs",
+          "type": "array"
+        },
+        "alignment_columns": {
+          "items": {
+            "$ref": "#/$defs/ProjectionAlignmentColumn"
+          },
+          "title": "Alignment Columns",
+          "type": "array"
+        },
+        "molstar_selections": {
+          "items": {
+            "$ref": "#/$defs/ProjectionMolstarSelection"
+          },
+          "title": "Molstar Selections",
+          "type": "array"
+        },
+        "highlight_ranges": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Highlight Ranges",
+          "type": "array"
+        },
+        "unresolved": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Unresolved",
+          "type": "array"
+        }
+      },
+      "required": [
+        "projection_candidate_id",
+        "guide_mapping_candidate_id",
+        "target_mapping_candidate_id",
+        "projection_status",
+        "selection_status",
+        "physical_topology",
+        "pdb_id",
+        "model_id",
+        "guide_position_refs",
+        "target_position_refs",
+        "alignment_columns",
+        "molstar_selections",
+        "highlight_ranges",
+        "unresolved"
+      ],
+      "title": "ProjectionCandidate",
+      "type": "object"
+    },
+    "ProjectionMappingCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "mapping_status": {
+          "title": "Mapping Status",
+          "type": "string"
+        },
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "label_asym_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Label Asym Ids",
+          "type": "array"
+        },
+        "positions": {
+          "items": {
+            "$ref": "#/$defs/ProjectionSidePosition"
+          },
+          "title": "Positions",
+          "type": "array"
+        },
+        "source": {
+          "enum": [
+            "experimental_oligo",
+            "pdb_deposited",
+            "user_supplied"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "source_sequence_status": {
+          "enum": [
+            "verified",
+            "partially_verified",
+            "unresolved",
+            "disputed",
+            "not_assessed"
+          ],
+          "title": "Source Sequence Status",
+          "type": "string"
+        },
+        "source_completeness": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Completeness"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        },
+        "oligo_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Oligo Id"
+        },
+        "physical_topology": {
+          "anyOf": [
+            {
+              "enum": [
+                "single_physical_chain",
+                "multiple_physical_chain_blocks"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Physical Topology"
+        },
+        "mapping_orientation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mapping Orientation"
+        },
+        "role_evidence_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Role Evidence Status"
+        },
+        "unresolved": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unresolved",
+          "type": "array"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "mapping_status",
+        "pdb_id",
+        "model_id",
+        "label_asym_ids",
+        "positions",
+        "source",
+        "source_sequence_status"
+      ],
+      "title": "ProjectionMappingCandidate",
+      "type": "object"
+    },
+    "ProjectionMolstarSelection": {
+      "additionalProperties": false,
+      "properties": {
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "label_asym_id": {
+          "title": "Label Asym Id",
+          "type": "string"
+        },
+        "label_seq_id": {
+          "title": "Label Seq Id",
+          "type": "string"
+        },
+        "auth_asym_id": {
+          "title": "Auth Asym Id",
+          "type": "string"
+        },
+        "auth_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Auth Seq Id"
+        },
+        "insertion_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Insertion Code"
+        },
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "component_kind": {
+          "enum": [
+            "standard_nucleotide",
+            "special_component"
+          ],
+          "title": "Component Kind",
+          "type": "string"
+        },
+        "coordinate_status": {
+          "enum": [
+            "observed",
+            "unobserved",
+            "not_assessed"
+          ],
+          "title": "Coordinate Status",
+          "type": "string"
+        },
+        "model_index": {
+          "title": "Model Index",
+          "type": "integer"
+        },
+        "coordinate_presence": {
+          "const": true,
+          "title": "Coordinate Presence",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "pdb_id",
+        "model_id",
+        "label_asym_id",
+        "label_seq_id",
+        "auth_asym_id",
+        "auth_seq_id",
+        "insertion_code",
+        "component_id",
+        "component_kind",
+        "coordinate_status",
+        "model_index",
+        "coordinate_presence"
+      ],
+      "title": "ProjectionMolstarSelection",
+      "type": "object"
+    },
+    "ProjectionPhysicalResidue": {
+      "additionalProperties": false,
+      "properties": {
+        "pdb_id": {
+          "title": "Pdb Id",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "label_asym_id": {
+          "title": "Label Asym Id",
+          "type": "string"
+        },
+        "label_seq_id": {
+          "title": "Label Seq Id",
+          "type": "string"
+        },
+        "auth_asym_id": {
+          "title": "Auth Asym Id",
+          "type": "string"
+        },
+        "auth_seq_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Auth Seq Id"
+        },
+        "insertion_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Insertion Code"
+        },
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "component_kind": {
+          "enum": [
+            "standard_nucleotide",
+            "special_component"
+          ],
+          "title": "Component Kind",
+          "type": "string"
+        },
+        "coordinate_status": {
+          "enum": [
+            "observed",
+            "unobserved",
+            "not_assessed"
+          ],
+          "title": "Coordinate Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pdb_id",
+        "model_id",
+        "label_asym_id",
+        "label_seq_id",
+        "auth_asym_id",
+        "auth_seq_id",
+        "insertion_code",
+        "component_id",
+        "component_kind",
+        "coordinate_status"
+      ],
+      "title": "ProjectionPhysicalResidue",
+      "type": "object"
+    },
+    "ProjectionSidePosition": {
+      "additionalProperties": false,
+      "properties": {
+        "projection_position_id": {
+          "title": "Projection Position Id",
+          "type": "string"
+        },
+        "side": {
+          "enum": [
+            "guide",
+            "target"
+          ],
+          "title": "Side",
+          "type": "string"
+        },
+        "original_position": {
+          "title": "Original Position",
+          "type": "integer"
+        },
+        "interval_local_position": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interval Local Position"
+        },
+        "raw_base": {
+          "title": "Raw Base",
+          "type": "string"
+        },
+        "normalized_base": {
+          "title": "Normalized Base",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "experimental_oligo",
+            "pdb_deposited",
+            "user_supplied"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "source_sequence_status": {
+          "enum": [
+            "verified",
+            "partially_verified",
+            "unresolved",
+            "disputed",
+            "not_assessed"
+          ],
+          "title": "Source Sequence Status",
+          "type": "string"
+        },
+        "mapping_candidate_id": {
+          "title": "Mapping Candidate Id",
+          "type": "string"
+        },
+        "mapping_method": {
+          "title": "Mapping Method",
+          "type": "string"
+        },
+        "mapping_orientation": {
+          "title": "Mapping Orientation",
+          "type": "string"
+        },
+        "mapping_block_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Mapping Block Id"
+        },
+        "mapping_status": {
+          "title": "Mapping Status",
+          "type": "string"
+        },
+        "coordinate_status": {
+          "enum": [
+            "observed",
+            "unobserved",
+            "not_assessed"
+          ],
+          "title": "Coordinate Status",
+          "type": "string"
+        },
+        "physical_residue_identity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProjectionPhysicalResidue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reference_base": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference Base"
+        },
+        "reference_sequence_concordance": {
+          "title": "Reference Sequence Concordance",
+          "type": "string"
+        }
+      },
+      "required": [
+        "projection_position_id",
+        "side",
+        "original_position",
+        "interval_local_position",
+        "raw_base",
+        "normalized_base",
+        "source",
+        "source_sequence_status",
+        "mapping_candidate_id",
+        "mapping_method",
+        "mapping_orientation",
+        "mapping_block_id",
+        "mapping_status",
+        "coordinate_status",
+        "physical_residue_identity",
+        "reference_base",
+        "reference_sequence_concordance"
+      ],
+      "title": "ProjectionSidePosition",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "projection_schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Projection Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "projection_id": {
+      "title": "Projection Id",
+      "type": "string"
+    },
+    "duplex_analysis_id": {
+      "title": "Duplex Analysis Id",
+      "type": "string"
+    },
+    "duplex_candidate_id": {
+      "title": "Duplex Candidate Id",
+      "type": "string"
+    },
+    "projection_status": {
+      "enum": [
+        "projected_unique",
+        "projected_unique_no_coordinate",
+        "projected_partial",
+        "ambiguous",
+        "unresolved",
+        "unsupported"
+      ],
+      "title": "Projection Status",
+      "type": "string"
+    },
+    "selection_status": {
+      "enum": [
+        "available",
+        "partial_available",
+        "no_coordinate",
+        "blocked_ambiguous",
+        "blocked_unresolved",
+        "user_preview_only",
+        "not_requested"
+      ],
+      "title": "Selection Status",
+      "type": "string"
+    },
+    "physical_topology": {
+      "enum": [
+        "single_physical_chain",
+        "multiple_physical_chain_blocks",
+        "not_assessed"
+      ],
+      "title": "Physical Topology",
+      "type": "string"
+    },
+    "pdb_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pdb Id"
+    },
+    "model_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Model Id"
+    },
+    "mapping_provenance": {
+      "additionalProperties": true,
+      "title": "Mapping Provenance",
+      "type": "object"
+    },
+    "mapping_candidates": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/ProjectionMappingCandidate"
+        },
+        "type": "array"
+      },
+      "propertyNames": {
+        "enum": [
+          "guide",
+          "target"
+        ]
+      },
+      "title": "Mapping Candidates",
+      "type": "object"
+    },
+    "projection_candidates": {
+      "items": {
+        "$ref": "#/$defs/ProjectionCandidate"
+      },
+      "title": "Projection Candidates",
+      "type": "array"
+    },
+    "side_positions": {
+      "items": {
+        "$ref": "#/$defs/ProjectionSidePosition"
+      },
+      "title": "Side Positions",
+      "type": "array"
+    },
+    "alignment_columns": {
+      "items": {
+        "$ref": "#/$defs/ProjectionAlignmentColumn"
+      },
+      "title": "Alignment Columns",
+      "type": "array"
+    },
+    "molstar_selections": {
+      "items": {
+        "$ref": "#/$defs/ProjectionMolstarSelection"
+      },
+      "title": "Molstar Selections",
+      "type": "array"
+    },
+    "highlight_ranges": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Highlight Ranges",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "unresolved": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Unresolved",
+      "type": "array"
+    },
+    "source_hashes": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Source Hashes",
+      "type": "object"
+    }
+  },
+  "required": [
+    "request_id",
+    "projection_id",
+    "duplex_analysis_id",
+    "duplex_candidate_id",
+    "projection_status",
+    "selection_status",
+    "physical_topology",
+    "mapping_provenance",
+    "mapping_candidates",
+    "projection_candidates",
+    "side_positions",
+    "alignment_columns",
+    "molstar_selections",
+    "highlight_ranges"
+  ],
+  "title": "GuideTargetProjectionResponse",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

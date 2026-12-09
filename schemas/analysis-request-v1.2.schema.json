@@ -1,0 +1,259 @@
+{
+  "$defs": {
+    "SourceReference": {
+      "additionalProperties": true,
+      "properties": {
+        "source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Id"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "source_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Type"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "oligo_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Oligo Id"
+        },
+        "label_asym_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label Asym Id"
+        }
+      },
+      "title": "SourceReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Explicit opt-in request contract for the new, isolated mapping engine.",
+  "properties": {
+    "schema_version": {
+      "const": "1.2",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Request Id",
+      "type": "string"
+    },
+    "sequence_source": {
+      "default": "custom",
+      "enum": [
+        "custom",
+        "experimental_oligo",
+        "pdb_polymer"
+      ],
+      "title": "Sequence Source",
+      "type": "string"
+    },
+    "sequence_raw": {
+      "maxLength": 5000,
+      "minLength": 1,
+      "title": "Sequence Raw",
+      "type": "string"
+    },
+    "molecule_type": {
+      "enum": [
+        "DNA",
+        "RNA"
+      ],
+      "title": "Molecule Type",
+      "type": "string"
+    },
+    "sequence_orientation": {
+      "enum": [
+        "5_to_3",
+        "3_to_5",
+        "unknown"
+      ],
+      "title": "Sequence Orientation",
+      "type": "string"
+    },
+    "role": {
+      "anyOf": [
+        {
+          "enum": [
+            "gRNA",
+            "TS",
+            "NTS",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Role"
+    },
+    "pdb_id": {
+      "title": "Pdb Id",
+      "type": "string"
+    },
+    "pdb_ids": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pdb Ids"
+    },
+    "label_asym_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Label Asym Id"
+    },
+    "alignment_method": {
+      "default": "semi_global",
+      "enum": [
+        "exact",
+        "global",
+        "semi_global"
+      ],
+      "title": "Alignment Method",
+      "type": "string"
+    },
+    "reverse_complement": {
+      "default": true,
+      "title": "Reverse Complement",
+      "type": "boolean"
+    },
+    "pairing_mode": {
+      "default": "same_type",
+      "enum": [
+        "same_type",
+        "rna_dna_pairing"
+      ],
+      "title": "Pairing Mode",
+      "type": "string"
+    },
+    "alignment_config_version": {
+      "default": "semi_global_v1",
+      "enum": [
+        "semi_global_v1",
+        "legacy_v1_1"
+      ],
+      "title": "Alignment Config Version",
+      "type": "string"
+    },
+    "source_reference": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/SourceReference"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "experimental_condition": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Experimental Condition"
+    }
+  },
+  "required": [
+    "schema_version",
+    "sequence_raw",
+    "molecule_type",
+    "sequence_orientation",
+    "pdb_id"
+  ],
+  "title": "AnalysisRequestV12",
+  "type": "object"
+}

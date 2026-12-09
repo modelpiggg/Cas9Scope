@@ -1,0 +1,39 @@
+@use 'molstar/lib/mol-plugin-ui/skin/light.scss';
+.molstar-host > .msp-plugin { position: absolute; inset: 0; height: 100%; width: 100%; }
+.molstar-host .msp-layout-standard { height: 100%; }
+.molstar-host .msp-viewport { background: #fbfcfd !important; }
+.molstar-host .msp-layout-region { border-color: #e7ebef !important; }
+.molstar-shell { position: relative; overflow: hidden; background: #fbfcfd; }
+.molstar-camera-presets {
+  position: absolute;
+  z-index: 12;
+  top: 12px;
+  left: 54px;
+  display: inline-flex;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid #e2e8ed;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 3px 12px rgba(54, 72, 89, .10);
+  backdrop-filter: blur(8px);
+}
+.molstar-camera-presets button {
+  min-height: 29px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 7px;
+  color: #6d7b88;
+  background: transparent;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+  transition: background-color .16s ease, color .16s ease;
+}
+.molstar-camera-presets button[aria-pressed='true'] {
+  color: #536d82;
+  background: #eaf0f4;
+}
+.molstar-camera-presets button:disabled { cursor: wait; opacity: .55; }
+.molstar-camera-presets button:focus-visible { outline: 2px solid #819bb0; outline-offset: 2px; }

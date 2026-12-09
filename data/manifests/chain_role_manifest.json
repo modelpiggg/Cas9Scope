@@ -1,0 +1,580 @@
+{
+  "generated_at": "2026-12-01",
+  "sources": {
+    "nature": {
+      "title": "Bravo et al. Structural basis for mismatch surveillance by CRISPR–Cas9 (Nature, 2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+      "verified_date": "2026-12-01"
+    },
+    "jiang": {
+      "title": "Jiang et al. Structures of a CRISPR-Cas9 R-loop complex primed for DNA cleavage (Science, 2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111852/",
+      "verified_date": "2026-12-01"
+    },
+    "rcsb_annotations": {
+      "title": "RCSB PDB chain annotations",
+      "url_template": "https://www.rcsb.org/annotations/{pdb_id}",
+      "verified_date": "2026-12-01"
+    },
+    "rcsb_entry": {
+      "title": "RCSB PDB entry",
+      "url_template": "https://www.rcsb.org/structure/{pdb_id}",
+      "verified_date": "2026-12-01"
+    },
+    "emdb": {
+      "title": "EMDB entry",
+      "url_template": "https://www.ebi.ac.uk/emdb/{emdb_id}",
+      "verified_date": "2026-12-01"
+    }
+  },
+  "sequence_convention": "deposited polymer sequence and label_seq_id order are written 5_to_3; no coordinate-missing residues removed",
+  "structures": [
+    {
+      "pdb_id": "7S4U",
+      "chains": [
+        {
+          "label_asym_id": "A",
+          "auth_asym_id": "A",
+          "entity_id": "1",
+          "polymer_type": "protein",
+          "role": "protein",
+          "logical_strand_id": "protein_A",
+          "segment_id": null,
+          "sequence_direction": null,
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4U",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4U",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "MDKKYSIGLDIGTNSVGWAVITDEYKVPSKKFKVLGNTDRHSIKKNLIGALLFDSGETAEATRLKRTARRRYTRRKNRICYLQEIFSNEMAKVDDSFFHRLEESFLVEEDKKHERHPIFGNIVDEVAYHEKYPTIYHLRKKLVDSTDKADLRLIYLALAHMIKFRGHFLIEGDLNPDNSDVDKLFIQLVQTYNQLFEENPINASGVDAKAILSARLSKSRRLENLIAQLPGEKKNGLFGNLIALSLGLTPNFKSNFDLAEDAKLQLSKDTYDDDLDNLLAQIGDQYADLFLAAKNLSDAILLSDILRVNTEITKAPLSASMIKRYDEHHQDLTLLKALVRQQLPEKYKEIFFDQSKNGYAGYIDGGASQEEFYKFIKPILEKMDGTEELLVKLNREDLLRKQRTFDNGSIPHQIHLGELHAILRRQEDFYPFLKDNREKIEKILTFRIPYYVGPLARGNSRFAWMTRKSEETITPWNFEEVVDKGASAQSFIERMTNFDKNLPNEKVLPKHSLLYEYFTVYNELTKVKYVTEGMRKPAFLSGEQKKAIVDLLFKTNRKVTVKQLKEDYFKKIECFDSVEISGVEDRFNASLGTYHDLLKIIKDKDFLDNEENEDILEDIVLTLTLFEDREMIEERLKTYAHLFDDKVMKQLKRRRYTGWGRLSRKLINGIRDKQSGKTILDFLKSDGFANRNFMQLIHDDSLTFKEDIQKAQVSGQGDSLHEHIANLAGSPAIKKGILQTVKVVDELVKVMGRHKPENIVIEMARENQTTQKGQKNSRERMKRIEEGIKELGSQILKEHPVENTQLQNEKLYLYYLQNGRDMYVDQELDINRLSDYDVDHIVPQSFLKDDSIDNKVLTRSDKNRGKSDNVPSEEVVKKMKNYWRQLLNAKLITQRKFDNLTKAERGGLSELDKAGFIKRQLVETRQITKHVAQILDSRMNTKYDENDKLIREVKVITLKSKLVSDFRKDFQFYKVREINNYHHAHDAYLNAVVGTALIKKYPKLESEFVYGDYKVYDVRKMIAKSEQEIGKATAKYFFYSNIMNFFKTEITLANGEIRKRPLIETNGETGEIVWDKGRDFATVRKVLSMPQVNIVKKTEVQTGGFSKESILPKRNSDKLIARKKDWDPKKYGGFDSPTVAYSVLVVAKVEKGKSKKLKSVKELLGITIMERSSFEKNPIDFLEAKGYKEVKKDLIIKLPKYSLFELENGRKRMLASAGELQKGNELALPSKYVNFLYLASHYEKLKGSPEDNEQKQLFVEQHKHYLDEIIEQISEFSKRVILADANLDKVLSAYNKHRDKPIREQAENIIHLFTLTNLGAPAAFKYFDTTIDRKRYTSTKEVLDATLIHQSITGLYETRIDLSQLGGD",
+          "polymer_sequence_length": 1368,
+          "residues_with_coordinates": 1092,
+          "coordinate_coverage_fraction": 0.7982456140350878
+        },
+        {
+          "label_asym_id": "B",
+          "auth_asym_id": "B",
+          "entity_id": "2",
+          "polymer_type": "RNA",
+          "role": "gRNA",
+          "logical_strand_id": "gRNA",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4U",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4U",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "ACGCAUAAAGAUGAGACGCGUUUUAGAGCUAGAAAUAGCAAGUUAAAAUAAGGCUAGUCCGUUAUCAACUUGAAAAAGUGGCACCGAGUCGGUGCUU",
+          "polymer_sequence_length": 97,
+          "residues_with_coordinates": 97,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "C",
+          "auth_asym_id": "C",
+          "entity_id": "3",
+          "polymer_type": "DNA",
+          "role": "TS",
+          "logical_strand_id": "TS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4U",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4U",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "CTGACGTTTGTACTCCAGCGTCTCATCTAATTGCGT",
+          "polymer_sequence_length": 36,
+          "residues_with_coordinates": 32,
+          "coordinate_coverage_fraction": 0.8888888888888888
+        },
+        {
+          "label_asym_id": "D",
+          "auth_asym_id": "D",
+          "entity_id": "4",
+          "polymer_type": "DNA",
+          "role": "NTS",
+          "logical_strand_id": "NTS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4U",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4U",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "TGGAGTACAAACGTCAG",
+          "polymer_sequence_length": 17,
+          "residues_with_coordinates": 13,
+          "coordinate_coverage_fraction": 0.7647058823529411
+        }
+      ]
+    },
+    {
+      "pdb_id": "7S4V",
+      "chains": [
+        {
+          "label_asym_id": "A",
+          "auth_asym_id": "A",
+          "entity_id": "1",
+          "polymer_type": "protein",
+          "role": "protein",
+          "logical_strand_id": "protein_A",
+          "segment_id": null,
+          "sequence_direction": null,
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4V",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4V",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "MDKKYSIGLDIGTNSVGWAVITDEYKVPSKKFKVLGNTDRHSIKKNLIGALLFDSGETAEATRLKRTARRRYTRRKNRICYLQEIFSNEMAKVDDSFFHRLEESFLVEEDKKHERHPIFGNIVDEVAYHEKYPTIYHLRKKLVDSTDKADLRLIYLALAHMIKFRGHFLIEGDLNPDNSDVDKLFIQLVQTYNQLFEENPINASGVDAKAILSARLSKSRRLENLIAQLPGEKKNGLFGNLIALSLGLTPNFKSNFDLAEDAKLQLSKDTYDDDLDNLLAQIGDQYADLFLAAKNLSDAILLSDILRVNTEITKAPLSASMIKRYDEHHQDLTLLKALVRQQLPEKYKEIFFDQSKNGYAGYIDGGASQEEFYKFIKPILEKMDGTEELLVKLNREDLLRKQRTFDNGSIPHQIHLGELHAILRRQEDFYPFLKDNREKIEKILTFRIPYYVGPLARGNSRFAWMTRKSEETITPWNFEEVVDKGASAQSFIERMTNFDKNLPNEKVLPKHSLLYEYFTVYNELTKVKYVTEGMRKPAFLSGEQKKAIVDLLFKTNRKVTVKQLKEDYFKKIECFDSVEISGVEDRFNASLGTYHDLLKIIKDKDFLDNEENEDILEDIVLTLTLFEDREMIEERLKTYAHLFDDKVMKQLKRRRYTGWGRLSRKLINGIRDKQSGKTILDFLKSDGFANRNFMQLIHDDSLTFKEDIQKAQVSGQGDSLHEHIANLAGSPAIKKGILQTVKVVDELVKVMGRHKPENIVIEMARENQTTQKGQKNSRERMKRIEEGIKELGSQILKEHPVENTQLQNEKLYLYYLQNGRDMYVDQELDINRLSDYDVDHIVPQSFLKDDSIDNKVLTRSDKNRGKSDNVPSEEVVKKMKNYWRQLLNAKLITQRKFDNLTKAERGGLSELDKAGFIKRQLVETRQITKHVAQILDSRMNTKYDENDKLIREVKVITLKSKLVSDFRKDFQFYKVREINNYHHAHDAYLNAVVGTALIKKYPKLESEFVYGDYKVYDVRKMIAKSEQEIGKATAKYFFYSNIMNFFKTEITLANGEIRKRPLIETNGETGEIVWDKGRDFATVRKVLSMPQVNIVKKTEVQTGGFSKESILPKRNSDKLIARKKDWDPKKYGGFDSPTVAYSVLVVAKVEKGKSKKLKSVKELLGITIMERSSFEKNPIDFLEAKGYKEVKKDLIIKLPKYSLFELENGRKRMLASAGELQKGNELALPSKYVNFLYLASHYEKLKGSPEDNEQKQLFVEQHKHYLDEIIEQISEFSKRVILADANLDKVLSAYNKHRDKPIREQAENIIHLFTLTNLGAPAAFKYFDTTIDRKRYTSTKEVLDATLIHQSITGLYETRIDLSQLGGD",
+          "polymer_sequence_length": 1368,
+          "residues_with_coordinates": 1122,
+          "coordinate_coverage_fraction": 0.8201754385964912
+        },
+        {
+          "label_asym_id": "B",
+          "auth_asym_id": "B",
+          "entity_id": "2",
+          "polymer_type": "RNA",
+          "role": "gRNA",
+          "logical_strand_id": "gRNA",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4V",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4V",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "GACGCAUAAAGAUGAGACGCGUUUUAGAGCUAGAAAUAGCAAGUUAAAAUAAGGCUAGUCCGUUAUCAACUUGAAAAAGUGGCACCGAGUCGGUGCUU",
+          "polymer_sequence_length": 98,
+          "residues_with_coordinates": 98,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "C",
+          "auth_asym_id": "C",
+          "entity_id": "3",
+          "polymer_type": "DNA",
+          "role": "TS",
+          "logical_strand_id": "TS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4V",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4V",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "CTAATCGCCAGCGTCTCATCTAATTGCGTCAGC",
+          "polymer_sequence_length": 33,
+          "residues_with_coordinates": 33,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "D",
+          "auth_asym_id": "D",
+          "entity_id": "4",
+          "polymer_type": "DNA",
+          "role": "NTS",
+          "logical_strand_id": "NTS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4V",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4V",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "GCTNNNNNNNNNNNNNNNNNNNNNNNNNNCTGGCGATTAG",
+          "polymer_sequence_length": 40,
+          "residues_with_coordinates": 14,
+          "coordinate_coverage_fraction": 0.35
+        }
+      ]
+    },
+    {
+      "pdb_id": "7S4X",
+      "chains": [
+        {
+          "label_asym_id": "A",
+          "auth_asym_id": "A",
+          "entity_id": "1",
+          "polymer_type": "protein",
+          "role": "protein",
+          "logical_strand_id": "protein_A",
+          "segment_id": null,
+          "sequence_direction": null,
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4X",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "MDKKYSIGLDIGTNSVGWAVITDEYKVPSKKFKVLGNTDRHSIKKNLIGALLFDSGETAEATRLKRTARRRYTRRKNRICYLQEIFSNEMAKVDDSFFHRLEESFLVEEDKKHERHPIFGNIVDEVAYHEKYPTIYHLRKKLVDSTDKADLRLIYLALAHMIKFRGHFLIEGDLNPDNSDVDKLFIQLVQTYNQLFEENPINASGVDAKAILSARLSKSRRLENLIAQLPGEKKNGLFGNLIALSLGLTPNFKSNFDLAEDAKLQLSKDTYDDDLDNLLAQIGDQYADLFLAAKNLSDAILLSDILRVNTEITKAPLSASMIKRYDEHHQDLTLLKALVRQQLPEKYKEIFFDQSKNGYAGYIDGGASQEEFYKFIKPILEKMDGTEELLVKLNREDLLRKQRTFDNGSIPHQIHLGELHAILRRQEDFYPFLKDNREKIEKILTFRIPYYVGPLARGNSRFAWMTRKSEETITPWNFEEVVDKGASAQSFIERMTNFDKNLPNEKVLPKHSLLYEYFTVYNELTKVKYVTEGMRKPAFLSGEQKKAIVDLLFKTNRKVTVKQLKEDYFKKIECFDSVEISGVEDRFNASLGTYHDLLKIIKDKDFLDNEENEDILEDIVLTLTLFEDREMIEERLKTYAHLFDDKVMKQLKRRRYTGWGRLSRKLINGIRDKQSGKTILDFLKSDGFANRNFMQLIHDDSLTFKEDIQKAQVSGQGDSLHEHIANLAGSPAIKKGILQTVKVVDELVKVMGRHKPENIVIEMARENQTTQKGQKNSRERMKRIEEGIKELGSQILKEHPVENTQLQNEKLYLYYLQNGRDMYVDQELDINRLSDYDVDHIVPQSFLKDDSIDNKVLTRSDKNRGKSDNVPSEEVVKKMKNYWRQLLNAKLITQRKFDNLTKAERGGLSELDKAGFIKRQLVETRQITKHVAQILDSRMNTKYDENDKLIREVKVITLKSKLVSDFRKDFQFYKVREINNYHHAHDAYLNAVVGTALIKKYPKLESEFVYGDYKVYDVRKMIAKSEQEIGKATAKYFFYSNIMNFFKTEITLANGEIRKRPLIETNGETGEIVWDKGRDFATVRKVLSMPQVNIVKKTEVQTGGFSKESILPKRNSDKLIARKKDWDPKKYGGFDSPTVAYSVLVVAKVEKGKSKKLKSVKELLGITIMERSSFEKNPIDFLEAKGYKEVKKDLIIKLPKYSLFELENGRKRMLASAGELQKGNELALPSKYVNFLYLASHYEKLKGSPEDNEQKQLFVEQHKHYLDEIIEQISEFSKRVILADANLDKVLSAYNKHRDKPIREQAENIIHLFTLTNLGAPAAFKYFDTTIDRKRYTSTKEVLDATLIHQSITGLYETRIDLSQLGGD",
+          "polymer_sequence_length": 1368,
+          "residues_with_coordinates": 1354,
+          "coordinate_coverage_fraction": 0.9897660818713451
+        },
+        {
+          "label_asym_id": "B",
+          "auth_asym_id": "B",
+          "entity_id": "2",
+          "polymer_type": "RNA",
+          "role": "gRNA",
+          "logical_strand_id": "gRNA",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4X",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "GACGCAUAAAGAUGAGACGCGUUUUAGAGCUAGAAAUAGCAAGUUAAAAUAAGGCUAGUCCGUUAUCAACUUGAAAAAGUGGCACCGAGUCGGUGCUU",
+          "polymer_sequence_length": 98,
+          "residues_with_coordinates": 98,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "C",
+          "auth_asym_id": "C",
+          "entity_id": "3",
+          "polymer_type": "DNA",
+          "role": "TS",
+          "logical_strand_id": "TS_segment_C",
+          "segment_id": "C",
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4X",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [
+            "RCSB annotates as TS; independent structural chain retained. Candidate ordered cleavage-fragment relation is analyzed separately and is not encoded as a residue mapping."
+          ],
+          "polymer_sequence": "CGTTTGTACTCCAGCG",
+          "polymer_sequence_length": 16,
+          "residues_with_coordinates": 16,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "D",
+          "auth_asym_id": "c",
+          "entity_id": "4",
+          "polymer_type": "DNA",
+          "role": "TS",
+          "logical_strand_id": "TS_segment_D",
+          "segment_id": "D",
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4X",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            },
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "Explicitly calls label D (auth c) a separate TS chain; not merged with label C."
+            }
+          ],
+          "confidence": "high",
+          "notes": [
+            "RCSB annotates as TS; independent structural chain retained. Candidate ordered cleavage-fragment relation is analyzed separately and is not encoded as a residue mapping."
+          ],
+          "polymer_sequence": "TCTCATCTTTATGCCAGAGC",
+          "polymer_sequence_length": 20,
+          "residues_with_coordinates": 20,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "E",
+          "auth_asym_id": "D",
+          "entity_id": "5",
+          "polymer_type": "DNA",
+          "role": "NTS",
+          "logical_strand_id": "NTS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "rcsb_annotations",
+              "url": "https://www.rcsb.org/annotations/7S4X",
+              "basis": "RCSB explicit chain-role annotation."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/7S4X",
+              "basis": "Deposited mmCIF entity, sequence, and chain numbering."
+            },
+            {
+              "source_id": "nature",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907077/",
+              "basis": "Primary paper interprets the gRNA-TS duplex and DNA strand behavior in the studied complex."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "GCTCTGGCATANNNNNNNNNCGCTGGAGTACAAACG",
+          "polymer_sequence_length": 36,
+          "residues_with_coordinates": 27,
+          "coordinate_coverage_fraction": 0.75
+        }
+      ]
+    },
+    {
+      "pdb_id": "5F9R",
+      "chains": [
+        {
+          "label_asym_id": "A",
+          "auth_asym_id": "B",
+          "entity_id": "1",
+          "polymer_type": "protein",
+          "role": "protein",
+          "logical_strand_id": "protein_A",
+          "segment_id": null,
+          "sequence_direction": null,
+          "role_evidence": [
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/5F9R",
+              "basis": "Deposited entity description and label/auth numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "MDKKYSIGLDIGTNSVGWAVITDEYKVPSKKFKVLGNTDRHSIKKNLIGALLFDSGETAEATRLKRTARRRYTRRKNRICYLQEIFSNEMAKVDDSFFHRLEESFLVEEDKKHERHPIFGNIVDEVAYHEKYPTIYHLRKKLVDSTDKADLRLIYLALAHMIKFRGHFLIEGDLNPDNSDVDKLFIQLVQTYNQLFEENPINASGVDAKAILSARLSKSRRLENLIAQLPGEKKNGLFGNLIALSLGLTPNFKSNFDLAEDAKLQLSKDTYDDDLDNLLAQIGDQYADLFLAAKNLSDAILLSDILRVNTEITKAPLSASMIKRYDEHHQDLTLLKALVRQQLPEKYKEIFFDQSKNGYAGYIDGGASQEEFYKFIKPILEKMDGTEELLVKLNREDLLRKQRTFDNGSIPHQIHLGELHAILRRQEDFYPFLKDNREKIEKILTFRIPYYVGPLARGNSRFAWMTRKSEETITPWNFEEVVDKGASAQSFIERMTNFDKNLPNEKVLPKHSLLYEYFTVYNELTKVKYVTEGMRKPAFLSGEQKKAIVDLLFKTNRKVTVKQLKEDYFKKIECFDSVEISGVEDRFNASLGTYHDLLKIIKDKDFLDNEENEDILEDIVLTLTLFEDREMIEERLKTYAHLFDDKVMKQLKRRRYTGWGRLSRKLINGIRDKQSGKTILDFLKSDGFANRNFMQLIHDDSLTFKEDIQKAQVSGQGDSLHEHIANLAGSPAIKKGILQTVKVVDELVKVMGRHKPENIVIEMARENQTTQKGQKNSRERMKRIEEGIKELGSQILKEHPVENTQLQNEKLYLYYLQNGRDMYVDQELDINRLSDYDVDHIVPQSFLKDDSIDNKVLTRSDKNRGKSDNVPSEEVVKKMKNYWRQLLNAKLITQRKFDNLTKAERGGLSELDKAGFIKRQLVETRQITKHVAQILDSRMNTKYDENDKLIREVKVITLKSKLVSDFRKDFQFYKVREINNYHHAHDAYLNAVVGTALIKKYPKLESEFVYGDYKVYDVRKMIAKSEQEIGKATAKYFFYSNIMNFFKTEITLANGEIRKRPLIETNGETGEIVWDKGRDFATVRKVLSMPQVNIVKKTEVQTGGFSKESILPKRNSDKLIARKKDWDPKKYGGFDSPTVAYSVLVVAKVEKGKSKKLKSVKELLGITIMERSSFEKNPIDFLEAKGYKEVKKDLIIKLPKYSLFELENGRKRMLASAGELQKGNELALPSKYVNFLYLASHYEKLKGSPEDNEQKQLFVEQHKHYLDEIIEQISEFSKRVILADANLDKVLSAYNKHRDKPIREQAENIIHLFTLTNLGAPAAFKYFDTTIDRKRYTSTKEVLDATLIHQSITGLYETRIDLSQLGGD",
+          "polymer_sequence_length": 1368,
+          "residues_with_coordinates": 1362,
+          "coordinate_coverage_fraction": 0.9956140350877193
+        },
+        {
+          "label_asym_id": "B",
+          "auth_asym_id": "A",
+          "entity_id": "2",
+          "polymer_type": "RNA",
+          "role": "gRNA",
+          "logical_strand_id": "gRNA",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "jiang",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111852/",
+              "basis": "Paper identifies the deposited RNA as sgRNA in the SpCas9 ternary complex."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/5F9R",
+              "basis": "Deposited entity description and label/auth numbering."
+            }
+          ],
+          "confidence": "high",
+          "notes": [
+            "Entity description says RNA (116-MER), while entity/scheme has 118 positions; position 1 is GTP and positions 117–118 lack coordinates. Keep chemical identity and all registered positions."
+          ],
+          "polymer_sequence": "GGCGCAUAAAGAUGAGACGCGUUUUAGAGCUAUGCUGUUUUGAAAAAAACAGCAUAGCAAGUUAAAAUAAGGCUAGUCCGUUAUCAACUUGAAAAAGUGGCACCGAGUCGGUGCUUCG",
+          "polymer_sequence_length": 118,
+          "residues_with_coordinates": 116,
+          "coordinate_coverage_fraction": 0.9830508474576272
+        },
+        {
+          "label_asym_id": "C",
+          "auth_asym_id": "C",
+          "entity_id": "3",
+          "polymer_type": "DNA",
+          "role": "TS",
+          "logical_strand_id": "TS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "jiang",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111852/",
+              "basis": "Article defines target strand by guide complementarity/RNA-DNA hybrid and describes displaced NTS; checked against this chain's sequence and coordinate contacts."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/5F9R",
+              "basis": "Deposited entity descriptions and label/auth numbering."
+            },
+            {
+              "source_id": "mmcif_coordinate_analysis",
+              "url": "data/structures/5F9R.cif",
+              "basis": "Reproducible deposited-coordinate base-contact calculation; output in sequence_alignment/{pdb}/alignment.json."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "CTAATCGCCAGCGTCTCATCTTTATGCGCC",
+          "polymer_sequence_length": 30,
+          "residues_with_coordinates": 30,
+          "coordinate_coverage_fraction": 1.0
+        },
+        {
+          "label_asym_id": "D",
+          "auth_asym_id": "D",
+          "entity_id": "4",
+          "polymer_type": "DNA",
+          "role": "NTS",
+          "logical_strand_id": "NTS",
+          "segment_id": null,
+          "sequence_direction": "5_to_3",
+          "role_evidence": [
+            {
+              "source_id": "jiang",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111852/",
+              "basis": "Article defines target strand by guide complementarity/RNA-DNA hybrid and describes displaced NTS; checked against this chain's sequence and coordinate contacts."
+            },
+            {
+              "source_id": "rcsb_entry",
+              "url": "https://www.rcsb.org/structure/5F9R",
+              "basis": "Deposited entity descriptions and label/auth numbering."
+            },
+            {
+              "source_id": "mmcif_coordinate_analysis",
+              "url": "data/structures/5F9R.cif",
+              "basis": "Reproducible deposited-coordinate base-contact calculation; output in sequence_alignment/{pdb}/alignment.json."
+            }
+          ],
+          "confidence": "high",
+          "notes": [],
+          "polymer_sequence": "GGCGCATAAAGATGAGACGCTGGCGATTAG",
+          "polymer_sequence_length": 30,
+          "residues_with_coordinates": 19,
+          "coordinate_coverage_fraction": 0.6333333333333333
+        }
+      ]
+    }
+  ]
+}
